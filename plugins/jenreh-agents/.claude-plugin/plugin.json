@@ -13,25 +13,14 @@
       "registryId": "jenreh:jenreh-agents",
       "kind": "local",
       "upstreamMarketplace": "jenreh/agent-skills",
-      "upstreamCommit": "61ee12c96014fdfc2b7b4ba6f06c4da72c698255",
+      "upstreamCommit": "eb24764cea7639b9015655a8da5b0f46f5840c75",
       "upstreamLicense": "Apache-2.0",
-      "sourceDigest": "d0b87d54ea80e14cccdaca4c9f3cf11440df14b50bb06e28eac0371ad92a3d21",
+      "sourceDigest": "7bf1adbcd92f39f3485c8d8d356876972a4fb128ecd47c02f2d09dc4f4070aef",
       "riskTier": "standard",
       "dataClassification": "internal",
-      "parts": [
-        {
-          "kind": "skill",
-          "name": "campaign-strategist",
-          "path": "skills/campaign-strategist",
-          "upstream": {
-            "repository": "https://github.com/ActiveCampaign/activecampaign-plugin.git",
-            "commit": "0ff858728bc52aee335d5475b0d4eb5f3a9589b0",
-            "path": ".",
-            "ref": "0ff858728bc52aee335d5475b0d4eb5f3a9589b0",
-            "plugin": "activecampaign",
-            "license": "MIT"
-          }
-        }
+      "supportedChannels": [
+        "beta",
+        "stable"
       ]
     },
     "com.openai": {

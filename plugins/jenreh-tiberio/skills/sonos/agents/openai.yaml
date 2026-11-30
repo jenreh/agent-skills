@@ -1,0 +1,8 @@
+interface:
+  display_name: "Sonos"
+  short_description: "Control playback and volume on Sonos speakers"
+  icon_small: "./assets/jenreh.svg"
+  icon_large: "./assets/jenreh.svg"
+  brand_color: "#4476AF"
+policy:
+  allow_implicit_invocation: true

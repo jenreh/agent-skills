@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "jenreh-reflex",
   "description": "reflex.dev / AppKit web skills: appkit-mantine-reference, appkit-user, reflex-docs, reflex-state-and-architecture, reflex-testing-state.",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "author": { "name": "Jens Rehpöhler" },
   "homepage": "https://github.com/jenreh/agent-skills",
   "repository": "https://github.com/jenreh/agent-skills",
@@ -14,11 +14,15 @@
       "registryId": "jenreh:jenreh-reflex",
       "kind": "local",
       "upstreamMarketplace": "jenreh/agent-skills",
-      "upstreamCommit": "43748cbfd1e10079f1c194be5f68b1de59dc359b",
+      "upstreamCommit": "eb24764cea7639b9015655a8da5b0f46f5840c75",
       "upstreamLicense": "MIT",
-      "sourceDigest": "805c8a72966e3428da7a0f31a41889eabeb2768e790e0e23032a1168defb8727",
+      "sourceDigest": "9217a05d97e12f680c65f647f33e1fedbcf58e1b32df5553905bd68e50276c90",
       "riskTier": "standard",
-      "dataClassification": "internal"
+      "dataClassification": "internal",
+      "supportedChannels": [
+        "beta",
+        "stable"
+      ]
     },
     "com.openai": {
       "interface": {

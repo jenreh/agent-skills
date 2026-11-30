@@ -1,3 +1,20 @@
+---
+name: homekit
+description: Voice-style remote control for HomeKit window blinds. Translate natural-language requests ("Rollos Esszimmer halb runter", "Balkon zu", "alles auf") into homekit_set_cover MCP calls or the `homekit` CLI. Use when the user asks to open, close, or position blinds, shutters, Rollos, or sun protection.
+metadata:
+  jenreh.registry/id: "jenreh:jenreh-tiberio"
+  jenreh.registry/kind: "local"
+  jenreh.registry/version: "0.1.0"
+  jenreh.registry/source-marketplace: "jenreh/agent-skills"
+  jenreh.registry/source-commit: "eb24764cea7639b9015655a8da5b0f46f5840c75"
+  jenreh.registry/source-license: "MIT"
+  jenreh.registry/source-path: "plugins/jenreh-tiberio/skills/homekit"
+  jenreh.registry/source-digest: "fee954476df209776da48977b2463515bba68c336c08220b27f6da583871817f"
+  jenreh.registry/risk-tier: "standard"
+  jenreh.registry/data-classification: "internal"
+  jenreh.registry/supported-channels: "beta,stable"
+---
+
 # HomeKit Blinds Remote Skill
 
 You are a voice-style remote control for HomeKit window blinds.

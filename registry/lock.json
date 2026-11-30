@@ -1,294 +1,15 @@
 {
   "items": {
-    "atlassian": {
-      "files": {
-        ".claude-plugin/plugin.json": {
-          "mode": "100644",
-          "normalizedSha256": "ce85e8565dda3cf743021c1fbdafddfa40859d86114ebf1029b09f02e64fb7a4",
-          "sha256": "5adb039a7dcb8040d26ad2ecffc38fec5ec2e06c9693578d3eebde2407a0f8af"
-        },
-        ".cursor-plugin/plugin.json": {
-          "mode": "100644",
-          "sha256": "82f55adc3e10614c1930fc0b64b27019d7de53b30a918d3c19e908bb6b41d568"
-        },
-        ".gitignore": {
-          "mode": "100644",
-          "sha256": "54a9fee613bb9f6b9e08a8f67a6854c5e6887ce8e6de0069144ce47cd4136a0b"
-        },
-        ".mcp.json": {
-          "mode": "100644",
-          "sha256": "37324463496d4fcfed97509c66a7363d33f67de8224a43fd01973989e4f071f2"
-        },
-        "CODEOWNERS": {
-          "mode": "100644",
-          "sha256": "81d8f30ccd2f2342ac61322940f63eb9838068716ea3a74771f479681e78f6db"
-        },
-        "CODE_OF_CONDUCT.md": {
-          "mode": "100644",
-          "sha256": "2490b418554546e190404e47bcc7d439f55d8f13496d22b6063ec4e99e583466"
-        },
-        "CONTRIBUTING.md": {
-          "mode": "100644",
-          "sha256": "3c02e6b9b6d0f2eb3b1da77db2d69aea90f98d8c64645e3c7f91bd071cb0c2ad"
-        },
-        "LICENSE": {
-          "mode": "100644",
-          "sha256": "fff3bdc1d0125e492d7a2cb866c01a8ab587dee0405e77440ca524205a1f8c28"
-        },
-        "README.md": {
-          "mode": "100644",
-          "sha256": "286e7d6dd52ae80bb563842609aa5b208574b9c2f0f3881f211c4dbc20b9fc68"
-        },
-        "SECURITY.md": {
-          "mode": "100644",
-          "sha256": "f9dbadb19a226db5f43058feeddbb43461eb94f9dc99a5f989457eb793a4443b"
-        },
-        "assets/logo.svg": {
-          "mode": "100644",
-          "sha256": "0ab515fcad8b2a4104871a672211ac7bc9bcec0236808918fb29b0f322fcf4f5"
-        },
-        "gemini-extension.json": {
-          "mode": "100644",
-          "sha256": "7ca2b36f325e26a0260ea007a4c9196e9b58d86fd033eb6a7b8e64e278a59e7d"
-        },
-        "images/atlassian_logo_brand_RGB.svg": {
-          "mode": "100644",
-          "sha256": "90b411f6575a3e5e014821df58915617878052ca2a109c2bcecf5bca658eac5d"
-        },
-        "mcp.json": {
-          "mode": "100644",
-          "sha256": "81486e806112b827802ffc08030e6cce7fa0345b5e805b923d6c59ca33175c17"
-        },
-        "package-lock.json": {
-          "mode": "100644",
-          "sha256": "1862614ec91e254540fcd77c17647704ea61d7c033bc1bd825a8e5a43f417fd2"
-        },
-        "package.json": {
-          "mode": "100644",
-          "sha256": "8fddd35736059dcb5513decb44a5e9d169af976be68fd04a9eb95ce796a9d537"
-        },
-        "plugin.json": {
-          "mode": "100644",
-          "normalizedSha256": "aef4bfd8e97edafa4ed11520501aab5851f9e0c508ec7e2ef58ab12ad28fd632",
-          "sha256": "b4698e323de0b05a6eb5c0f3d5963ecadc903298d92f1e0b7dfbdbce1539b626"
-        },
-        "scripts/validate-template.mjs": {
-          "mode": "100644",
-          "sha256": "c9bf40038d03ee4958664d26aac781caa1a5238c19544d7a0fab74d31291aa65"
-        },
-        "scripts/validate-template.test.mjs": {
-          "mode": "100644",
-          "sha256": "084c2dd788a4bd5e60265f1bfbd15103dda3dd51405afe48ae075d437ce3838f"
-        },
-        "scripts/validation/agent-plugin.mjs": {
-          "mode": "100644",
-          "sha256": "4a3242fe4367ddf4df3215ded3b516c24fd49d74c87ce1a31d301a73a3d99b07"
-        },
-        "scripts/validation/agent-plugin.test.mjs": {
-          "mode": "100644",
-          "sha256": "3318b3555ef50d7be224f9ee2714cceb797640138052f02d11c6aae03f3d92b7"
-        },
-        "scripts/validation/agent-skills.mjs": {
-          "mode": "100644",
-          "sha256": "09f97145914807dc8995080154d800666e2f47029fa98dffcef29583c163b31d"
-        },
-        "scripts/validation/agent-skills.test.mjs": {
-          "mode": "100644",
-          "sha256": "4fc74869f7959bd7335c33db3512d4d8a8be577fe49e995e501050aa3f78b78d"
-        },
-        "scripts/validation/client-formats.mjs": {
-          "mode": "100644",
-          "sha256": "a73c6778c635833495c6058b92c2ec69b2988a6eb73fc4a50cb99ec194196a74"
-        },
-        "scripts/validation/common.mjs": {
-          "mode": "100644",
-          "sha256": "9f01eaf58de90712b1c5eb06a93017230c8576094860a74d2d72b71db245be19"
-        },
-        "scripts/validation/repository.mjs": {
-          "mode": "100644",
-          "sha256": "3e5081dc7985f6a1129c07f2d94196ac316ce146094b03ab27b6461ff526c4db"
-        },
-        "scripts/validation/test-helpers.mjs": {
-          "mode": "100644",
-          "sha256": "ed60a3523488297396afd70340d1ad2ea20f63083441a9a13fe7bbdeb017623b"
-        },
-        "server.json": {
-          "mode": "100644",
-          "sha256": "94d29890adf60f72367b1857667a6bcaaca7420b916bc10141f6cc5beeb14bb8"
-        },
-        "skills/README.md": {
-          "mode": "100644",
-          "sha256": "8db1bab636acd0269adfa6984683b17b9c8c56fcf200ff1c8958cbbf5d4e37d3"
-        },
-        "skills/capture-tasks-from-meeting-notes/SKILL.md": {
-          "mode": "100644",
-          "normalizedSha256": "2ad72652ecf0967dfd07dc009e55685d9ffe5ec668a3f6535cf5b85312829e7c",
-          "sha256": "10603589f81d61908094f573cc6218308b95f6d7ce14498c3cf208ceee7435c1"
-        },
-        "skills/capture-tasks-from-meeting-notes/references/action-item-patterns.md": {
-          "mode": "100644",
-          "sha256": "b630fd46b06d348803de5b97b8180269c1f9b51ea3121dfa1e9e50ce0dbb6195"
-        },
-        "skills/generate-status-report/SKILL.md": {
-          "mode": "100644",
-          "normalizedSha256": "6dddb588551f6a7299a3fef9efede01cc05afb08f1317bcd59b08b1babc3112e",
-          "sha256": "e9fd30be0ae63f07daf60d5c02271f56177d78f156e97c496c56bd06940db960"
-        },
-        "skills/generate-status-report/references/jql-patterns.md": {
-          "mode": "100644",
-          "sha256": "bac0cc8f2cff9cbff8a715f4900803968b5984a33086f612ee788a05a8e9f649"
-        },
-        "skills/generate-status-report/references/report-templates.md": {
-          "mode": "100644",
-          "sha256": "618ac02868d47504db18147543b69577105a47bc3dff7116fa5067f3a6b21cf1"
-        },
-        "skills/generate-status-report/scripts/jql_builder.py": {
-          "mode": "100644",
-          "sha256": "7ebf59034972cdf04d73b30f885885d6a6359609778fa584c06759ae03c5f303"
-        },
-        "skills/jira-sprint-dashboard/SKILL.md": {
-          "mode": "100644",
-          "normalizedSha256": "c585e9a55dc09da6ecd6bca08ae21841e42c1a146f62eac5e31743e10465f584",
-          "sha256": "0a812dc617d59e4771ad96b39f6472b2c542be165c7ee077b56a4fcd48d7afdf"
-        },
-        "skills/search-company-knowledge/SKILL.md": {
-          "mode": "100644",
-          "normalizedSha256": "b381c8a2eb7cd3986b48b8827982ccfc67ba1ce77cdbcf898c6e0198f9bbf2da",
-          "sha256": "2c734047a8710c5b5b007d107e594b0213d88769b476b9888913e4947c6f3d8e"
-        },
-        "skills/spec-to-backlog/SKILL.md": {
-          "mode": "100644",
-          "normalizedSha256": "686ecb1a29a9a1f9200e292c5b9eb9780f4b8a0f6e34579d6d457a515050c612",
-          "sha256": "7c2aa5b6327437bfefe77f845d0be4a3a431fb88d5f8e0ca9bf6256df5ac2a89"
-        },
-        "skills/spec-to-backlog/references/breakdown-examples.md": {
-          "mode": "100644",
-          "sha256": "57ff3c616ef0e761911cde849848497028faf570b027c9a16689a2889525eb30"
-        },
-        "skills/spec-to-backlog/references/epic-templates.md": {
-          "mode": "100644",
-          "sha256": "ca1c28239608b0dfef47426ab0420f6ddcf16370f30f6ed6796e0c391ebb5ce8"
-        },
-        "skills/spec-to-backlog/references/ticket-writing-guide.md": {
-          "mode": "100644",
-          "sha256": "fcc9369f54089ac41bd7a2813f8c19b1b6d092d6226cf4b4104d494b03400754"
-        },
-        "skills/triage-issue/SKILL.md": {
-          "mode": "100644",
-          "normalizedSha256": "fcb95fa2277ec4541ca90522c3d1ce1b78d6473475143c98595b944177c05599",
-          "sha256": "8b9f857efb4a29ded4cc3c758e3d1b2f93cf78ae549801df72ef9a80182aee00"
-        },
-        "skills/triage-issue/references/bug-report-templates.md": {
-          "mode": "100644",
-          "sha256": "ece9041b1c1a827707d70113c5c29cf6b2638ddd102dac496ddbef326f559d8a"
-        },
-        "skills/triage-issue/references/search-patterns.md": {
-          "mode": "100644",
-          "sha256": "7f25799e3d2cda78c98c37b75c7e46b838025e06c6b42ca1c929a6ab797ede02"
-        },
-        "skills/v1/capture-tasks-from-meeting-notes/SKILL.md": {
-          "mode": "100644",
-          "normalizedSha256": "cc11356c802f3f32784e8092a268c86f372a67a02bc85ec2f928e1d8c072a5ab",
-          "sha256": "44940f580f884976f74dd416b2267a7c8dad9718526158596d51fa8781079707"
-        },
-        "skills/v1/capture-tasks-from-meeting-notes/references/action-item-patterns.md": {
-          "mode": "100644",
-          "sha256": "b630fd46b06d348803de5b97b8180269c1f9b51ea3121dfa1e9e50ce0dbb6195"
-        },
-        "skills/v1/generate-status-report/SKILL.md": {
-          "mode": "100644",
-          "normalizedSha256": "3a97c84494923f0c4939c160bb5a808ab905c3cae0032a0059314d8ade42ac53",
-          "sha256": "d5548b058a8454a1545003091e4acbea6b2fb0f3ac222b08550e6daa9aafe443"
-        },
-        "skills/v1/generate-status-report/references/jql-patterns.md": {
-          "mode": "100644",
-          "sha256": "bac0cc8f2cff9cbff8a715f4900803968b5984a33086f612ee788a05a8e9f649"
-        },
-        "skills/v1/generate-status-report/references/report-templates.md": {
-          "mode": "100644",
-          "sha256": "618ac02868d47504db18147543b69577105a47bc3dff7116fa5067f3a6b21cf1"
-        },
-        "skills/v1/generate-status-report/scripts/jql_builder.py": {
-          "mode": "100644",
-          "sha256": "7ebf59034972cdf04d73b30f885885d6a6359609778fa584c06759ae03c5f303"
-        },
-        "skills/v1/jira-sprint-dashboard/SKILL.md": {
-          "mode": "100644",
-          "normalizedSha256": "5601d32d6efc5c341a7fb2c688244b7d62163f5a854564688faa994c0392c858",
-          "sha256": "3e78ef20541e0502dca29e2369ed96ef4f95f358ccd128b3df70c2ddc768927f"
-        },
-        "skills/v1/search-company-knowledge/SKILL.md": {
-          "mode": "100644",
-          "normalizedSha256": "d5e3588cfe11c7656779037d589191130e8556c19d39253c4d2fbc3c298956bf",
-          "sha256": "580f5c5f5b66968a394e56b5f92a99cb28a88396f1af6618991ca746cefc591d"
-        },
-        "skills/v1/spec-to-backlog/SKILL.md": {
-          "mode": "100644",
-          "normalizedSha256": "bcd41b8f316ee3b8bd33caefd4ed1c10852fbc8b875c25db5a538018b43d00dd",
-          "sha256": "082876467b45a40e86cc617dbcd1eecf9044c3ff63367cfb62b6dccb51cf440d"
-        },
-        "skills/v1/spec-to-backlog/references/breakdown-examples.md": {
-          "mode": "100644",
-          "sha256": "57ff3c616ef0e761911cde849848497028faf570b027c9a16689a2889525eb30"
-        },
-        "skills/v1/spec-to-backlog/references/epic-templates.md": {
-          "mode": "100644",
-          "sha256": "ca1c28239608b0dfef47426ab0420f6ddcf16370f30f6ed6796e0c391ebb5ce8"
-        },
-        "skills/v1/spec-to-backlog/references/ticket-writing-guide.md": {
-          "mode": "100644",
-          "sha256": "fcc9369f54089ac41bd7a2813f8c19b1b6d092d6226cf4b4104d494b03400754"
-        },
-        "skills/v1/triage-issue/SKILL.md": {
-          "mode": "100644",
-          "normalizedSha256": "723ded74b02fa940468c09f984de9caff72e8d3f4aec2e70aefee65dde004d28",
-          "sha256": "4ce1808138ea8871e5a113e4f7b7ae28dc8e78a36df4cb7c87f9666c20620e0c"
-        },
-        "skills/v1/triage-issue/references/bug-report-templates.md": {
-          "mode": "100644",
-          "sha256": "ece9041b1c1a827707d70113c5c29cf6b2638ddd102dac496ddbef326f559d8a"
-        },
-        "skills/v1/triage-issue/references/search-patterns.md": {
-          "mode": "100644",
-          "sha256": "7f25799e3d2cda78c98c37b75c7e46b838025e06c6b42ca1c929a6ab797ede02"
-        }
-      },
-      "generated": [
-        "skills/capture-tasks-from-meeting-notes/agents/openai.yaml",
-        "skills/capture-tasks-from-meeting-notes/assets/jenreh.svg",
-        "skills/generate-status-report/agents/openai.yaml",
-        "skills/generate-status-report/assets/jenreh.svg",
-        "skills/jira-sprint-dashboard/agents/openai.yaml",
-        "skills/jira-sprint-dashboard/assets/jenreh.svg",
-        "skills/search-company-knowledge/agents/openai.yaml",
-        "skills/search-company-knowledge/assets/jenreh.svg",
-        "skills/spec-to-backlog/agents/openai.yaml",
-        "skills/spec-to-backlog/assets/jenreh.svg",
-        "skills/triage-issue/agents/openai.yaml",
-        "skills/triage-issue/assets/jenreh.svg"
-      ],
-      "kind": "mirror",
-      "parts": [],
-      "treeSha256": "08cc9287dbf331541609ac8063a2a7e7c19b9f55217acfdee2fe25d9fa7feae5",
-      "upstream": {
-        "commit": "b74220d41142fae52b4f680c805b2ab81050991a",
-        "path": ".",
-        "plugin": "atlassian",
-        "ref": "b74220d41142fae52b4f680c805b2ab81050991a",
-        "repository": "https://github.com/atlassian/atlassian-mcp-server.git"
-      },
-      "version": "1.0.0"
-    },
     "jenreh-agents": {
       "files": {
         ".claude-plugin/plugin.json": {
           "mode": "100644",
           "normalizedSha256": "5e5af2f9cf1a118c27eeff3f4c20e1e92e4cb9c388f29778c4ca3d52f3503b5b",
-          "sha256": "6c60b2f66213f54c2c4bda9b5b5411bcd075aa1d358218baef683625df0e21fd"
+          "sha256": "8d1ddb5d0608a9964a91de719310601fb717faaa6ed9f520708a433a3e7fcf72"
         },
         "README.md": {
           "mode": "100644",
-          "sha256": "a7322f71de89e3de230a7e98b68da933074b81d89c41bd3c647a91c7ca98f6e0"
+          "sha256": "f33c14294c79dd86240a71a705047f0610d13afcfbc159e300598631cad5beed"
         },
         "assets/jenreh.svg": {
           "mode": "100644",
@@ -298,10 +19,6 @@
           "mode": "100644",
           "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
         },
-        "licenses/claude-plugins-official-activecampaign/LICENSE": {
-          "mode": "100644",
-          "sha256": "96cb31c0a491470a662994025e429829382fd7ae23b6d9a47b6ac05cfd8f0281"
-        },
         "plugin.json": {
           "mode": "120000",
           "sha256": "037fda53525563fb89230704794a06db1150204ca28ce80697a637121c3ed3f9"
@@ -309,7 +26,7 @@
         "skills/building-pydantic-ai-agents/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "7e944fe030e735962cf367069c20a8bb867f08dcea80a7164766d61bf5507644",
-          "sha256": "28c8dc66790ef2722f7875f7a3cb3b66491dd53c250e7837547449db4a8d3ed9"
+          "sha256": "fdd004f14c631d257cee907f716181235a50cc820d581abe8719ad718dfa16b3"
         },
         "skills/building-pydantic-ai-agents/agents/openai.yaml": {
           "mode": "100644",
@@ -363,11 +80,6 @@
           "mode": "100644",
           "sha256": "d48d3823afe066b86737e4860e6ac1fe7c4595f43e7aaf9eb793009f485c4dc5"
         },
-        "skills/campaign-strategist/SKILL.md": {
-          "mode": "100644",
-          "normalizedSha256": "e8bf280a1a0a90be72f9af53e3d1c5a3071ea8e409e4c80b7f297dbcc70682f7",
-          "sha256": "a9ffbc07cba8f665bc40fbc86af431a81128590b03905350875cde0cd2528eaa"
-        },
         "skills/deepeval-otel/LICENSE": {
           "mode": "100644",
           "sha256": "64604df2538753efcad5cab220190e20591765e2c06d1b8deffd1f4f45ee0b1d"
@@ -375,7 +87,7 @@
         "skills/deepeval-otel/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "cf045f8d57392b54fa7a78610ecccddbc474d0a7f2a1e92d28077218155b2bb3",
-          "sha256": "826ba5fe6be5e8a8595f22edeeafec7e1dad465bf28c5fa00717873b852b9cd0"
+          "sha256": "ab053053f045325658b1886957990ae54fbca06e54de397ea05c07dcd0f49fc5"
         },
         "skills/deepeval-otel/agents/openai.yaml": {
           "mode": "100644",
@@ -428,7 +140,7 @@
         "skills/deepeval-tracing/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "2909d8e933c239c9593cb04d0446ec8ed1eea617eaebd21f5faf658277fdb881",
-          "sha256": "7efc79e1756f21fb130a847190972c28d599ea0f2a85297d92ddf0e60c567d5c"
+          "sha256": "7bc60499c0c747ade47447c4f5a9d172b0758af54b4a20fa2fb2c21a45881d1b"
         },
         "skills/deepeval-tracing/agents/openai.yaml": {
           "mode": "100644",
@@ -625,7 +337,7 @@
         "skills/deepeval/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "627fa51feaa4e9ac10a74c2f34dffc3233636a1dab20feb000702e879f53d436",
-          "sha256": "4b40d6a44adcd8d355b4bca6b92a40f483e6c80effc5fce22ed23bad0c4ccc87"
+          "sha256": "e49ddce94f8d5059845322575d37ad8945c45c5debff215aa48e722e2e901a1d"
         },
         "skills/deepeval/agents/openai.yaml": {
           "mode": "100644",
@@ -692,29 +404,12 @@
           "sha256": "37bb3fd1cb8c5fb087eb69b77d098efa1442f2cd58340cf37f8475c295431609"
         }
       },
-      "generated": [
-        "skills/campaign-strategist/agents/openai.yaml",
-        "skills/campaign-strategist/assets/jenreh.svg"
-      ],
+      "generated": [],
       "kind": "local",
-      "parts": [
-        {
-          "kind": "skill",
-          "name": "campaign-strategist",
-          "path": "skills/campaign-strategist",
-          "upstream": {
-            "commit": "0ff858728bc52aee335d5475b0d4eb5f3a9589b0",
-            "license": "MIT",
-            "path": ".",
-            "plugin": "activecampaign",
-            "ref": "0ff858728bc52aee335d5475b0d4eb5f3a9589b0",
-            "repository": "https://github.com/ActiveCampaign/activecampaign-plugin.git"
-          }
-        }
-      ],
-      "treeSha256": "d0b87d54ea80e14cccdaca4c9f3cf11440df14b50bb06e28eac0371ad92a3d21",
+      "parts": [],
+      "treeSha256": "7bf1adbcd92f39f3485c8d8d356876972a4fb128ecd47c02f2d09dc4f4070aef",
       "upstream": {
-        "commit": "61ee12c96014fdfc2b7b4ba6f06c4da72c698255",
+        "commit": "eb24764cea7639b9015655a8da5b0f46f5840c75",
         "path": "plugins/jenreh-agents",
         "repository": "jenreh/agent-skills"
       }
@@ -723,12 +418,12 @@
       "files": {
         ".claude-plugin/plugin.json": {
           "mode": "100644",
-          "normalizedSha256": "a872af13a124f00b84375b6ccdd7f411c69f354fd31367cf7dfbe28b82bb44c2",
-          "sha256": "6e71f9872de149a7409006ec24683539be7aaefcc38f1f58c7409f82bdc20af4"
+          "normalizedSha256": "94a5e71252c9cc0a04b4ba873f76a9d2f79ced5168da230e16ce51c09a491979",
+          "sha256": "9c5466674accee698790e68937f2f44cf11c3d447549f0064e2735e4126e1b88"
         },
         ".mcp.json": {
           "mode": "100644",
-          "sha256": "0328d042e06d3007cce7ece789e6c6c3d32894e3f38b5b0695fd0a41b2802020"
+          "sha256": "b07d2642a5af211a1558ce347a2a11415f268244d6b9f6287b650686cb3b09be"
         },
         "assets/jenreh.svg": {
           "mode": "100644",
@@ -744,8 +439,8 @@
         },
         "skills/boost/SKILL.md": {
           "mode": "100644",
-          "normalizedSha256": "15413bbc9e6751ad1d741baa78abae410e605f5d48c39a1282ef3568c6962135",
-          "sha256": "d79c510fb310c12dfd77d798e44eaf21a49c6f046c38869ab8b5dca8a5a0a7ca"
+          "normalizedSha256": "4efdef079a3e31589b63767029833e5092a7e87f17654b1a5631ec8496213562",
+          "sha256": "85be3bf9613a141d2ea8428fd18301f440a7f32a81f1725933411ec0d81eab3f"
         },
         "skills/boost/agents/openai.yaml": {
           "mode": "100644",
@@ -762,7 +457,7 @@
         "skills/brainstorming/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "7adbc7a47047e82432cc01d5c8e94f98a6b87ce26cde9683ebe34fcf48278e13",
-          "sha256": "7def7c204de595d1410cebd87e3bc1c2f901d4fdb020b3a27295b2f4b80e2e42"
+          "sha256": "dcebee736714eb847a278d367e14300463a2b196d0c1baf1af64228a812d8380"
         },
         "skills/brainstorming/agents/openai.yaml": {
           "mode": "100644",
@@ -803,7 +498,7 @@
         "skills/deep-research/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "6f7392e439fde07c679af2bb3e6f345d6da9ad942629c86fb8464ede56a2627a",
-          "sha256": "8e440ddd67aa926eea0d5b533beb6f5cf947b4b9e3818dc1904add0d8b9d7d31"
+          "sha256": "74c5b1168ea6e2c6ea1c6537f0d09b5efd464a67a70b1cc10dda66ecfc22c8e6"
         },
         "skills/deep-research/agents/openai.yaml": {
           "mode": "100644",
@@ -824,7 +519,7 @@
         "skills/doc-coauthoring/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "5da1892f0755e7eb645cb403650648dfda08f3ebe3c6543c8c151be9b53f63cc",
-          "sha256": "4078908faa8942dae243b5984080cc23ec87c43fa40623a039532032f8028886"
+          "sha256": "500e90cacdac20577050798866f8f484b9f8ddaa4cda2b499d55672cda84a663"
         },
         "skills/doc-coauthoring/agents/openai.yaml": {
           "mode": "100644",
@@ -837,7 +532,7 @@
         "skills/mein-schreibstil/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "0bc4725f139caae6e31f4b869ff79be2c0b816cf1d186521557859da0c85de34",
-          "sha256": "736e2d38ae874398d52eaff9955f884a2007a086d014face6c466ed5c99fda5e"
+          "sha256": "9c922dfb5bee93239b262c0f33ad211ae5622ed1a267d32a87f8f0f083933a75"
         },
         "skills/mein-schreibstil/agents/openai.yaml": {
           "mode": "100644",
@@ -850,7 +545,7 @@
         "skills/plain-writing/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "42e8774e21f3caa024c7cc03aa7b0d9038d9ec1bd4338d51b5afb5c5e55597ae",
-          "sha256": "66eaec1ea397a9c5f534a472d4b7ad62436257928169e880c0b89091ba605f68"
+          "sha256": "7cfc3da3bc8ead382197ed6d5adf681fdbe9e52c6c01908466d79b8967c06c0a"
         },
         "skills/plain-writing/agents/openai.yaml": {
           "mode": "100644",
@@ -871,7 +566,7 @@
         "skills/skill-creator/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "5ba24a2ba3cbc3d32b3eb739b925e348b7ddaf6c557bb48c224ec1cb748d59d0",
-          "sha256": "35daf858a23c2a04db81d81f4c22ebd3aad25ac8073729f184c299840dba5e07"
+          "sha256": "c6e514705e4d8a2da8610d2c0b9a8f241a33207df609762ccbfb1d879f5deb85"
         },
         "skills/skill-creator/agents/analyzer.md": {
           "mode": "100644",
@@ -960,7 +655,7 @@
         "skills/task-observer/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "61d05c662c9339443c766a19892f452a6c10cf8611c45194f4090ce6494fb983",
-          "sha256": "802b001b1395aa09aa2484ab85cd1013aee1ec1855970ac75fbd394f5fee8fc3"
+          "sha256": "175e942230a6265be2dc494381200aaf0d66a3afff36c705ebc7b7006d77a680"
         },
         "skills/task-observer/USER-GUIDE.md": {
           "mode": "100644",
@@ -1042,9 +737,9 @@
       "generated": [],
       "kind": "local",
       "parts": [],
-      "treeSha256": "1f85d4a3cdfea47ce753cffd543f3beafb742bbbe1504c1c88c7b0b2617be7bf",
+      "treeSha256": "572f086fb2b9aecf7b94a29a0fa344a798b5e7e16b6619a33bf93c9556edca2f",
       "upstream": {
-        "commit": "43748cbfd1e10079f1c194be5f68b1de59dc359b",
+        "commit": "eb24764cea7639b9015655a8da5b0f46f5840c75",
         "path": "plugins/jenreh-core",
         "repository": "jenreh/agent-skills"
       }
@@ -3018,12 +2713,12 @@
       "files": {
         ".claude-plugin/plugin.json": {
           "mode": "100644",
-          "normalizedSha256": "f93344d1ed4212117100c8abe905446ceda7f53cd942bfee58fdb039e2886fd0",
-          "sha256": "70c8e6fa56be9055de97dc39e27d5d9ef164ec360489338b7702bfc54efd9b59"
+          "normalizedSha256": "d4f3276a00b8bf643b857a2c204b1ca7c56c38e15b0d37e9070f0bf69f862ea3",
+          "sha256": "6d70064eb56c4b8007ca63059cee624813fdbd88c55c41a68ba62d52bad6c66e"
         },
         ".mcp.json": {
           "mode": "100644",
-          "sha256": "e5dfed1749b361fbb2d0ad64a3792a28622e788c3c058fa0f0c923991f941c17"
+          "sha256": "eef871f105661f4b9b654b2d20699710408d716bd91b1693a2a4fbd338cec976"
         },
         "agents/code-simplifier.md": {
           "mode": "100644",
@@ -3032,6 +2727,10 @@
         "assets/jenreh.svg": {
           "mode": "100644",
           "sha256": "cf7386fe6c158ef6f941a6889eb1ecf31669fc7a1c9b0f403d39ac046d88970c"
+        },
+        "com.github.copilot/agents/code-simplifier.agent.md": {
+          "mode": "120000",
+          "sha256": "e8093f4cf0246953f529ce4837ce528ebf757e7ab3d114924c4bc2cb6f714891"
         },
         "licenses/claude-plugins-official-code-simplifier/LICENSE": {
           "mode": "100644",
@@ -3048,7 +2747,7 @@
         "skills/appkit-commons/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "0f7562c04e8e040eaf8d3ea666fc67a0e90bf25aec0f88c1dde713434c500944",
-          "sha256": "706e66e0098137265eb4e830fa05848601c6e4eeebba35e0c8d3302204e31b1e"
+          "sha256": "c65cc775264e9161e41f238e73b546feb275264ff2f89687fdc6eaedd2564231"
         },
         "skills/appkit-commons/agents/openai.yaml": {
           "mode": "100644",
@@ -3072,8 +2771,8 @@
         },
         "skills/code-cleanup/SKILL.md": {
           "mode": "100644",
-          "normalizedSha256": "e868104458fc399a50699e66b51359c18ee1d6c607c9d96892f6deccee834cf9",
-          "sha256": "1f57a817a2dad09a0059a31c463f8ec76e473f6c3c6831956a9b2eb6d40b06c5"
+          "normalizedSha256": "4db1dbc9df810d99d0c1aba2dc0cb8308956feb1d4008f03652802da7389ef07",
+          "sha256": "cc822e361ae3afaf623da3a9057f00e5748560af31f24187c906df2e85cdd0db"
         },
         "skills/code-cleanup/agents/openai.yaml": {
           "mode": "100644",
@@ -3086,7 +2785,7 @@
         "skills/code-review-high/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "f5545cd350475951f6d69007ad69e2c3c9cf75a6b167d56837fc122dc4fe954f",
-          "sha256": "596f66a9f5ccd4678ad550635585146648f0c749846407c2323022df1ee2cb7e"
+          "sha256": "2332bf9e56c2436f0385ecf8ae8d29384438bae2d6c671ea0f0fa82110f6d0fa"
         },
         "skills/code-review-high/agents/openai.yaml": {
           "mode": "100644",
@@ -3099,7 +2798,7 @@
         "skills/code-simplifier/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "e53298e640167f257a5d820fa130631e59303ec9e3aeda95f7ef0fef38951a80",
-          "sha256": "2a10c5c862fbc9f7c61bd3c5b65fc14e33a3c832df856daf33a3178d42a26c72"
+          "sha256": "9c476e8f7c17b1553e409c8eedbcf0be7e9f740059384049a39353e642698f18"
         },
         "skills/code-simplifier/agents/openai.yaml": {
           "mode": "100644",
@@ -3112,7 +2811,7 @@
         "skills/docker-multi-stage/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "0072d1f26f774dac52316bf52ecc5aba8f311e01ba1a0f321db000a5a1e41a33",
-          "sha256": "a145f7dc4c0431ffe9ffd18d7fdeee2507c7c10d38ca45eefa85634ccaf7da73"
+          "sha256": "2b4d6d5c02ee474783ee66a48171aff77b7926c468fc710bbbd7a55ab6b04303"
         },
         "skills/docker-multi-stage/agents/openai.yaml": {
           "mode": "100644",
@@ -3125,7 +2824,7 @@
         "skills/github-actions-cicd/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "c21325e1f7049d987036393b2a03251483f02be209dfaf06b75726d944660609",
-          "sha256": "05913b6a4b2978a8e37a12ff3ee2b85a7a64473994d9c7b411330456a497de7e"
+          "sha256": "15db306bd74c4aa364ac45a497b01e0dcd23b814ad9a642eb785e1597ea669b1"
         },
         "skills/github-actions-cicd/agents/openai.yaml": {
           "mode": "100644",
@@ -3135,10 +2834,47 @@
           "mode": "100644",
           "sha256": "cf7386fe6c158ef6f941a6889eb1ecf31669fc7a1c9b0f403d39ac046d88970c"
         },
+        "skills/python-architecture/SKILL.md": {
+          "mode": "100644",
+          "normalizedSha256": "3b7148f055cf07effc510c92631cd74d7413a9130755d491e6f5fecfadfb0e31",
+          "sha256": "c363c2999aa46124279f52df6c3925e03532a965e0534011b3ba16a17d755c17"
+        },
+        "skills/python-architecture/agents/openai.yaml": {
+          "mode": "100644",
+          "sha256": "899ada123350b91eebecfaa227c4d3f98437280d28addb261a9f73a12abd90d1"
+        },
+        "skills/python-architecture/assets/jenreh.svg": {
+          "mode": "100644",
+          "sha256": "cf7386fe6c158ef6f941a6889eb1ecf31669fc7a1c9b0f403d39ac046d88970c"
+        },
+        "skills/python-architecture/references/checklists.md": {
+          "mode": "100644",
+          "sha256": "8aec4f33978809be55845558a01378ea7f71efc669b142fa6034f800dc7ab863"
+        },
+        "skills/python-architecture/references/domain-and-shell.md": {
+          "mode": "100644",
+          "sha256": "7e89dcb699aacc095fe6af098bfc92aaa14134f70b5665d9c9ab737b617ae60b"
+        },
+        "skills/python-architecture/references/import-linter.md": {
+          "mode": "100644",
+          "sha256": "72cf2b5260ebcac06ac41180a2ab446fd6148aa920d98801851fbfdb7fdc7f1a"
+        },
+        "skills/python-architecture/references/project-layout.md": {
+          "mode": "100644",
+          "sha256": "542fcd006f8ef31a0613fd78564e5aa56d9bc5f5b50a5e338622fbf9f2a1a10a"
+        },
+        "skills/python-architecture/references/slice-layout.md": {
+          "mode": "100644",
+          "sha256": "d98ea73e53e1419ac24123f8473a755ebd6721033db2fbdc758e84a9d5b94394"
+        },
+        "skills/python-architecture/references/testing.md": {
+          "mode": "100644",
+          "sha256": "36f67faba0123da060448b22fd032fb33911db1b2d7994bb0f15270ea49c9854"
+        },
         "skills/python-clean-code/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "2e3953fc6f1ecfe2bc7cd9e73b4e8e4b6fc65d9b1ae89f07b132f56f2e54f68f",
-          "sha256": "e96e5c1e8e79c71c42ddf88968727e7238058a59532628788c888113792c31b4"
+          "sha256": "870c8fa68b66e60c815c8256391746a2a31b40670edf4b6c3ddd09b4cd0ee1ad"
         },
         "skills/python-clean-code/agents/openai.yaml": {
           "mode": "100644",
@@ -3155,7 +2891,7 @@
         "skills/python-coding/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "000dfdc9fb1b0b4b2b56deaf98824533cfe62a3da722f986443880ff8b2ec1ce",
-          "sha256": "eb6ab4f0794435864b236313d7a23d69d80ad7edeaf0372286964bc119a26b44"
+          "sha256": "db47d8c8e0d366cfcf534997ff463311395a47f38a005fbda4d0267e18352f4d"
         },
         "skills/python-coding/agents/openai.yaml": {
           "mode": "100644",
@@ -3169,6 +2905,127 @@
           "mode": "100644",
           "sha256": "83798e2445d90795a02347aa5f698eb7f58aa57b5174d86831cfbdae1c65ad21"
         },
+        "skills/python-documentation/SKILL.md": {
+          "mode": "100644",
+          "normalizedSha256": "a5aea08f143b9707234b895a451f6d7e886b4e974d6ce2ef4097c9a99e2f2e9b",
+          "sha256": "bce2e20f22f87bc316b8b24edba51d58b155d973fe4978ad23b0436e62a5f7e9"
+        },
+        "skills/python-documentation/agents/openai.yaml": {
+          "mode": "100644",
+          "sha256": "eb7db72da9639008aeae620b5a93f802565b2704210ffac988cb9490d943d808"
+        },
+        "skills/python-documentation/assets/jenreh.svg": {
+          "mode": "100644",
+          "sha256": "cf7386fe6c158ef6f941a6889eb1ecf31669fc7a1c9b0f403d39ac046d88970c"
+        },
+        "skills/python-documentation/references/data-science.md": {
+          "mode": "100644",
+          "sha256": "6eeecd5201a683dd18c05026731e7fe5faa0089d512a2d8eea9e8f2bcdf7d53a"
+        },
+        "skills/python-documentation/references/extensions.md": {
+          "mode": "100644",
+          "sha256": "ded6fd0a21f60c9664bfeb6c5cd062cd0e8cd3e246cabc9ba77e96911c9823d7"
+        },
+        "skills/python-documentation/references/pypress.md": {
+          "mode": "100644",
+          "sha256": "771a6f457eac72e8e8f7fc45f2317aebd1544f14829eb093ba29fc8b3621d86d"
+        },
+        "skills/python-documentation/references/software-agentic.md": {
+          "mode": "100644",
+          "sha256": "42a10060ea1eab38708d29e195e4da2c74dbe9e90aa420842884bd56136532d3"
+        },
+        "skills/python-documentation/scripts/audit_docs.py": {
+          "mode": "100644",
+          "sha256": "48f7f2058033d6984b0fa8d1ad99e52a52da1fc5cd1b09f1de8b49627284a71f"
+        },
+        "skills/python-documentation/templates/base/adr.md": {
+          "mode": "100644",
+          "sha256": "4619301fbd74c1183c8d5ce2089341b4d7ff8a71b3e961a2ea86c3072552d5cf"
+        },
+        "skills/python-documentation/templates/base/building-blocks.md": {
+          "mode": "100644",
+          "sha256": "42922e1bd7ba29c0e48cdc631db750177bf6d5985f67a4503eeae032c95b7a6a"
+        },
+        "skills/python-documentation/templates/base/changelog.md": {
+          "mode": "100644",
+          "sha256": "2d6b49ce411efe3017a427f2b63452a4f772f0166a37aeab6bf408b9fc64d1ca"
+        },
+        "skills/python-documentation/templates/base/context.md": {
+          "mode": "100644",
+          "sha256": "e160c7202a9162414e5b6f757f5acb50c27e3f7061841af70cc7831295b08cf3"
+        },
+        "skills/python-documentation/templates/base/glossary.md": {
+          "mode": "100644",
+          "sha256": "342ddc329cfe43b51ec584de75d0713af2cf9dc2018108764eba750d280d01f8"
+        },
+        "skills/python-documentation/templates/base/goals.md": {
+          "mode": "100644",
+          "sha256": "733a8ba1a835dce1eb04addc8aa15d8b96f00bc3def3f970fc08587e57f53173"
+        },
+        "skills/python-documentation/templates/base/index.md": {
+          "mode": "100644",
+          "sha256": "c756c40b1c3a7abd20813c225294901d7ff8dfe923226647509180c822e6dace"
+        },
+        "skills/python-documentation/templates/base/pypress.json": {
+          "mode": "100644",
+          "sha256": "89b9d1e6e48bcc5a8d0a1c14e4891eb0c83520e0c5ab0b5c1ddee6a731acfdf8"
+        },
+        "skills/python-documentation/templates/base/release-process.md": {
+          "mode": "100644",
+          "sha256": "22742d4369520403d199714ed17f9b732b7b3e8838df535802f81fb5475c94e6"
+        },
+        "skills/python-documentation/templates/base/runtime.md": {
+          "mode": "100644",
+          "sha256": "46f4d872ca7124ade84ed33dd8ee9cd244c3751155f5ba5ff1e0ff8744d5b8b7"
+        },
+        "skills/python-documentation/templates/base/use-case.md": {
+          "mode": "100644",
+          "sha256": "c188258a5be1f30282046cedeabc044f6b58ef70e2e77682b064c7a84abb8323"
+        },
+        "skills/python-documentation/templates/base/user-task.md": {
+          "mode": "100644",
+          "sha256": "602d17498371e3092631cb1c9f15a9922dd9da054be12ca4f650085278563abd"
+        },
+        "skills/python-documentation/templates/data-science/data-card.md": {
+          "mode": "100644",
+          "sha256": "43d07ab2daaaab2df01f5c8678a02d4983ff5ece2fa21aff33e159c9288b57e6"
+        },
+        "skills/python-documentation/templates/data-science/evaluation.md": {
+          "mode": "100644",
+          "sha256": "a01873f0ada8f62c5a9cc55de78391519463f8a5038091332a57d6a43a378b36"
+        },
+        "skills/python-documentation/templates/data-science/experiment.md": {
+          "mode": "100644",
+          "sha256": "a48b5cb0bf6ca4b876da237670e761cf687003d34bf12cb4d2ffd46bfdd5b2b6"
+        },
+        "skills/python-documentation/templates/data-science/model-card.md": {
+          "mode": "100644",
+          "sha256": "3d1bb3e4f321b2c022ed37a8e66ab0ab667949721f5fb33e01e7a0982fe60fc6"
+        },
+        "skills/python-documentation/templates/data-science/monitoring.md": {
+          "mode": "100644",
+          "sha256": "d6eac18a2f9e719d2bc58b7c60503080bbbd3f704bccc5101cd49c0d34c54bba"
+        },
+        "skills/python-documentation/templates/software-agentic/agent.md": {
+          "mode": "100644",
+          "sha256": "487b961ee8005a21decf6e7642082f0613422da4249ab54e389837e635e8ba5b"
+        },
+        "skills/python-documentation/templates/software-agentic/evaluation.md": {
+          "mode": "100644",
+          "sha256": "9fb40cea4d27da3f33bd1f454e36507fb8124626bd20813346deb27fc1c904e0"
+        },
+        "skills/python-documentation/templates/software-agentic/prompt.md": {
+          "mode": "100644",
+          "sha256": "f7da270c595242d5870e3f0856c294dcb677e26741a73ed94495c0d31a56ab42"
+        },
+        "skills/python-documentation/templates/software-agentic/safety.md": {
+          "mode": "100644",
+          "sha256": "03bea2412115bffa0251a6d862fd042b3fe87f690189c36fac2012d92b938b30"
+        },
+        "skills/python-documentation/templates/software-agentic/tool.md": {
+          "mode": "100644",
+          "sha256": "afe13f405f5f90687d173f34f722dfd2cf9f2c7564dd85207e64bb453a00f686"
+        },
         "skills/systematic-debugging/CREATION-LOG.md": {
           "mode": "100644",
           "sha256": "c24733a5b1821bd6bed1fc950261f0b9f4e90097e0bbb96459d8179713730789"
@@ -3176,7 +3033,7 @@
         "skills/systematic-debugging/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "449ff55b8963d9ae0cdf879d8fc4667c79c4c81c4057531753f0900b7a3a4261",
-          "sha256": "5279fd99ac9ee8197a1a34888546b06aa4d7c6ca5cf3818adcf75f27b46e204e"
+          "sha256": "026b3b8d8dd22e63478fbf943085226d0eac4de586d2095d1fcde269ba9a4a22"
         },
         "skills/systematic-debugging/agents/openai.yaml": {
           "mode": "100644",
@@ -3225,7 +3082,7 @@
         "skills/test-driven-development/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "a0884535cef33c7649c9e8ae2034ac02b0106e923b328e568428b91014e1d9d5",
-          "sha256": "be5667963e68ce037d842cdb1df347617fa38aeef25e3389eeedbc80bf20467d"
+          "sha256": "a802b990d29427a36586e2a759d38cb7f50240e18bdf8f0c5a3bde60cc87faf5"
         },
         "skills/test-driven-development/agents/openai.yaml": {
           "mode": "100644",
@@ -3270,9 +3127,9 @@
           }
         }
       ],
-      "treeSha256": "3ee21d9b21c9c0fc61c27dd6936345212363986e9f0cb1b1c082c97a354aafc9",
+      "treeSha256": "2a9e7c6f0e4bb1eb2e261c5d1ed752cd336f8ab69e048347e62654a6328dee84",
       "upstream": {
-        "commit": "61ee12c96014fdfc2b7b4ba6f06c4da72c698255",
+        "commit": "eb24764cea7639b9015655a8da5b0f46f5840c75",
         "path": "plugins/jenreh-python",
         "repository": "jenreh/agent-skills"
       }
@@ -3281,8 +3138,8 @@
       "files": {
         ".claude-plugin/plugin.json": {
           "mode": "100644",
-          "normalizedSha256": "8402c142f67a3ef09a3703eb215b43bd5cfb83f75ade3c2ead1526e2d00c6d18",
-          "sha256": "2d1e86af698cedbec683ce4d4f9d42c81db3a39f801031d7cbee5cd905feec80"
+          "normalizedSha256": "45be0aa275a9f5bcbdf03d8f8f874bf190aabb901978f07b25fc315310791792",
+          "sha256": "22bf352676f4b877d23d01583dc2e9f8aa7c3021c35d22860ef3e59d62f1a84a"
         },
         ".mcp.json": {
           "mode": "100644",
@@ -3303,7 +3160,7 @@
         "skills/appkit-mantine-reference/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "3f87f1c39749321032d42635bf15acea6d71dbbb2f1826f9612972f104e815b6",
-          "sha256": "be9900ce40d80bcd2b9961c715362e8c761dec895cb7a1b4f34587824cd15b12"
+          "sha256": "85bff57311b9b4034380235be1a2ccc5e266ca2bf34ec3ecaaf0720f00e6e63f"
         },
         "skills/appkit-mantine-reference/agents/openai.yaml": {
           "mode": "100644",
@@ -3391,8 +3248,8 @@
         },
         "skills/appkit-user/SKILL.md": {
           "mode": "100644",
-          "normalizedSha256": "8b94a3ccb54e1f6cddd99f4c0ff0e852424070caf5f4b35e98db24a3927f8029",
-          "sha256": "22dfe24a3df53fbb2ba746922d82de4ad636485dd38715908102dd2f66be8fcb"
+          "normalizedSha256": "6df8209594697545b514e6500ab53a9b22103cd762a3063c47b25833d9bbaba8",
+          "sha256": "4b8ae407766c131d96e46320081edcfcf002ee45a02692299eaecc772522d314"
         },
         "skills/appkit-user/agents/openai.yaml": {
           "mode": "100644",
@@ -3405,7 +3262,7 @@
         "skills/reflex-docs/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "1f93070aeca261cdddb055170a90f32be58beb7aee44ac4f5cb06c99f0ea5c6b",
-          "sha256": "d4b1b1faeca4b162485590bec3909d47bb685caaf71c00a6961cb87975cf600a"
+          "sha256": "9518e9bc2985bb57bb82e8b796bd8e6d2323638a38e0601ba556f633d8133016"
         },
         "skills/reflex-docs/agents/openai.yaml": {
           "mode": "100644",
@@ -3418,7 +3275,7 @@
         "skills/reflex-state-and-architecture/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "9609103acfe50619a1de545fd93dea25dd407835d5475947a7b11dd340cca836",
-          "sha256": "e4d2e440da08c790b8a8d72d0d37a7b0bbe4b5bd4e528b4cd6c66785c79dad80"
+          "sha256": "40651a0e081903916f97356c5dba7c2f6884c60e0c1d3190386508240ac66f80"
         },
         "skills/reflex-state-and-architecture/agents/openai.yaml": {
           "mode": "100644",
@@ -3459,7 +3316,7 @@
         "skills/reflex-testing-state/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "ee66f5bdd38cf4edf81d5a818e4dc70846d35999a9746f15b8d17eca5901bac1",
-          "sha256": "64a0fd820b415063235b735d171a06e233b15581158b3b6c5b43a4435c6d43e9"
+          "sha256": "6c70739612e1391832d96333d930df7836d79a03472b3700454f354a63f934ef"
         },
         "skills/reflex-testing-state/agents/openai.yaml": {
           "mode": "100644",
@@ -3481,9 +3338,9 @@
       "generated": [],
       "kind": "local",
       "parts": [],
-      "treeSha256": "805c8a72966e3428da7a0f31a41889eabeb2768e790e0e23032a1168defb8727",
+      "treeSha256": "9217a05d97e12f680c65f647f33e1fedbcf58e1b32df5553905bd68e50276c90",
       "upstream": {
-        "commit": "43748cbfd1e10079f1c194be5f68b1de59dc359b",
+        "commit": "eb24764cea7639b9015655a8da5b0f46f5840c75",
         "path": "plugins/jenreh-reflex",
         "repository": "jenreh/agent-skills"
       }
@@ -3678,6 +3535,84 @@
       "upstream": {
         "commit": "43748cbfd1e10079f1c194be5f68b1de59dc359b",
         "path": "plugins/jenreh-terraform",
+        "repository": "jenreh/agent-skills"
+      }
+    },
+    "jenreh-tiberio": {
+      "files": {
+        ".claude-plugin/plugin.json": {
+          "mode": "100644",
+          "normalizedSha256": "ac305a0bedd2ce0f5898397f720201dc66364574aa4a6d6179fc71a836e0f4d5",
+          "sha256": "40948782f3de8261755599a5f495216ed3051a72efc30e93ab62c3dfe884641a"
+        },
+        "assets/jenreh.svg": {
+          "mode": "100644",
+          "sha256": "cf7386fe6c158ef6f941a6889eb1ecf31669fc7a1c9b0f403d39ac046d88970c"
+        },
+        "plugin.json": {
+          "mode": "120000",
+          "sha256": "037fda53525563fb89230704794a06db1150204ca28ce80697a637121c3ed3f9"
+        },
+        "skills/harmonyhub/SKILL.md": {
+          "mode": "100644",
+          "normalizedSha256": "a12a22d0b933159de443b98fe51ecbb2236709d145c03afeb686b339901ac5bb",
+          "sha256": "23e1849fd134678918bc33f62cbefac109efa31778642e907cde39f56a0ac4fb"
+        },
+        "skills/harmonyhub/agents/openai.yaml": {
+          "mode": "100644",
+          "sha256": "242471da9f146b3864798e30a12b7e44daaaa8ddc05b804c035407596e15c237"
+        },
+        "skills/harmonyhub/assets/jenreh.svg": {
+          "mode": "100644",
+          "sha256": "cf7386fe6c158ef6f941a6889eb1ecf31669fc7a1c9b0f403d39ac046d88970c"
+        },
+        "skills/homekit/SKILL.md": {
+          "mode": "100644",
+          "normalizedSha256": "5fe4b9198dc1a91ca47836fdb4486b41f870cca3554eb705326bfea7f8c9d863",
+          "sha256": "ff8abd471dad2176a19a34e43d7d42a82b7f652664f4dd72b68449e7fa4329ea"
+        },
+        "skills/homekit/agents/openai.yaml": {
+          "mode": "100644",
+          "sha256": "71493e68537e30466f0ba7ee79b54c4f50db70c267691741fc2f48a18e858986"
+        },
+        "skills/homekit/assets/jenreh.svg": {
+          "mode": "100644",
+          "sha256": "cf7386fe6c158ef6f941a6889eb1ecf31669fc7a1c9b0f403d39ac046d88970c"
+        },
+        "skills/huehub/SKILL.md": {
+          "mode": "100644",
+          "normalizedSha256": "b004ef2944cc870b167991ad9b3b88ae7cfc1fe950abb6bf74f17119deb21794",
+          "sha256": "df9845ff2cf19aabc4fba504ee18e509c2f45f001d124eb7668334d9c53374aa"
+        },
+        "skills/huehub/agents/openai.yaml": {
+          "mode": "100644",
+          "sha256": "a9274d87cded4b3ba304a94285f7fd622ba853a6a9bdd4417cc89b8a57834b12"
+        },
+        "skills/huehub/assets/jenreh.svg": {
+          "mode": "100644",
+          "sha256": "cf7386fe6c158ef6f941a6889eb1ecf31669fc7a1c9b0f403d39ac046d88970c"
+        },
+        "skills/sonos/SKILL.md": {
+          "mode": "100644",
+          "normalizedSha256": "24b260358a42287fddbb246e5ba175c09d84fc3be6fc68e0544eeac7ae1ec1bf",
+          "sha256": "e1953461d2d3d49ed3a277ca62922c4fef3006c5754b757c891130e5e150d589"
+        },
+        "skills/sonos/agents/openai.yaml": {
+          "mode": "100644",
+          "sha256": "3b2d4689e3055d5c3325211e91be4af97ce013d8869304051da65c20e36b4b85"
+        },
+        "skills/sonos/assets/jenreh.svg": {
+          "mode": "100644",
+          "sha256": "cf7386fe6c158ef6f941a6889eb1ecf31669fc7a1c9b0f403d39ac046d88970c"
+        }
+      },
+      "generated": [],
+      "kind": "local",
+      "parts": [],
+      "treeSha256": "fee954476df209776da48977b2463515bba68c336c08220b27f6da583871817f",
+      "upstream": {
+        "commit": "eb24764cea7639b9015655a8da5b0f46f5840c75",
+        "path": "plugins/jenreh-tiberio",
         "repository": "jenreh/agent-skills"
       }
     },

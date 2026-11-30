@@ -1,0 +1,34 @@
+{
+  "title": "TODO: project name",
+  "themeConfig": {
+    "nav": [
+      {"text": "User", "link": "/user/guide", "activeMatch": "^/user/"},
+      {"text": "Use Cases", "link": "/use-cases/example", "activeMatch": "^/use-cases/"},
+      {"text": "Architecture", "link": "/architecture/01-goals", "activeMatch": "^/architecture/"},
+      {"text": "Operations", "link": "/operations/installation", "activeMatch": "^/operations/"},
+      {"text": "Release", "link": "/release/process", "activeMatch": "^/release/"}
+    ],
+    "sidebar": {
+      "/": [{"text": "Home", "link": "/"}],
+      "/user/": [{"text": "User", "items": [{"text": "Guide", "link": "/user/guide"}]}],
+      "/use-cases/": [{"text": "Use Cases", "items": [{"text": "TODO: use case", "link": "/use-cases/example"}]}],
+      "/architecture/": [
+        {"text": "Architecture", "items": [
+          {"text": "Goals", "link": "/architecture/01-goals"},
+          {"text": "Context", "link": "/architecture/03-context"},
+          {"text": "Building blocks", "link": "/architecture/05-building-blocks"},
+          {"text": "Runtime", "link": "/architecture/06-runtime"},
+          {"text": "Glossary", "link": "/architecture/12-glossary"}
+        ]},
+        {"text": "Decisions", "items": [
+          {"text": "0001. TODO: decision", "link": "/architecture/09-decisions/0001-title"}
+        ]}
+      ],
+      "/operations/": [{"text": "Operations", "items": [{"text": "Installation", "link": "/operations/installation"}]}],
+      "/release/": [{"text": "Release", "items": [
+        {"text": "Process", "link": "/release/process"},
+        {"text": "Changelog", "link": "/release/changelog"}
+      ]}]
+    }
+  }
+}

@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "jenreh-python",
-  "description": "Python skills: python-coding, python-clean-code, appkit-commons, code-cleanup, code-review-high, code-simplifier, docker-multi-stage, github-actions-cicd, systematic-debugging, test-driven-development.",
-  "version": "0.6.1",
+  "description": "Python skills: python-architecture, python-coding, python-clean-code, python-documentation, appkit-commons, code-cleanup, code-review-high, code-simplifier, docker-multi-stage, github-actions-cicd, systematic-debugging, test-driven-development.",
+  "version": "0.7.0",
   "author": { "name": "Jens Rehpöhler" },
   "homepage": "https://github.com/jenreh/agent-skills",
   "repository": "https://github.com/jenreh/agent-skills",
@@ -14,11 +14,15 @@
       "registryId": "jenreh:jenreh-python",
       "kind": "local",
       "upstreamMarketplace": "jenreh/agent-skills",
-      "upstreamCommit": "61ee12c96014fdfc2b7b4ba6f06c4da72c698255",
+      "upstreamCommit": "eb24764cea7639b9015655a8da5b0f46f5840c75",
       "upstreamLicense": "MIT",
-      "sourceDigest": "3ee21d9b21c9c0fc61c27dd6936345212363986e9f0cb1b1c082c97a354aafc9",
+      "sourceDigest": "2a9e7c6f0e4bb1eb2e261c5d1ed752cd336f8ab69e048347e62654a6328dee84",
       "riskTier": "standard",
       "dataClassification": "internal",
+      "supportedChannels": [
+        "beta",
+        "stable"
+      ],
       "parts": [
         {
           "kind": "agent",
@@ -51,8 +55,8 @@
     "com.openai": {
       "interface": {
         "displayName": "jenreh Python",
-        "shortDescription": "Python style, clean code, debugging, TDD, and CI",
-        "longDescription": "Python skills: python-coding, python-clean-code, appkit-commons, code-cleanup, code-review-high, code-simplifier, docker-multi-stage, github-actions-cicd, systematic-debugging, test-driven-development.",
+        "shortDescription": "Python architecture, style, docs, TDD, and CI",
+        "longDescription": "Python skills: python-architecture, python-coding, python-clean-code, python-documentation, appkit-commons, code-cleanup, code-review-high, code-simplifier, docker-multi-stage, github-actions-cicd, systematic-debugging, test-driven-development.",
         "developerName": "Jens Rehpöhler",
         "category": "Coding",
         "websiteURL": "https://github.com/jenreh/agent-skills",

@@ -1,0 +1,8 @@
+interface:
+  display_name: "Harmony Hub"
+  short_description: "Control TV and activities through Logitech Harmony Hub"
+  icon_small: "./assets/jenreh.svg"
+  icon_large: "./assets/jenreh.svg"
+  brand_color: "#4476AF"
+policy:
+  allow_implicit_invocation: true

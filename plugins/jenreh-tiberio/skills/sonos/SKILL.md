@@ -2,6 +2,18 @@
 name: sonos
 description: Voice-style remote control for Sonos speakers. Translate natural-language requests ("spiel 1LIVE im Büro", "lauter", "mach das Wohnzimmer leiser") into sonos_* MCP tool calls.
 trigger: /sonos
+metadata:
+  jenreh.registry/id: "jenreh:jenreh-tiberio"
+  jenreh.registry/kind: "local"
+  jenreh.registry/version: "0.1.0"
+  jenreh.registry/source-marketplace: "jenreh/agent-skills"
+  jenreh.registry/source-commit: "eb24764cea7639b9015655a8da5b0f46f5840c75"
+  jenreh.registry/source-license: "MIT"
+  jenreh.registry/source-path: "plugins/jenreh-tiberio/skills/sonos"
+  jenreh.registry/source-digest: "fee954476df209776da48977b2463515bba68c336c08220b27f6da583871817f"
+  jenreh.registry/risk-tier: "standard"
+  jenreh.registry/data-classification: "internal"
+  jenreh.registry/supported-channels: "beta,stable"
 ---
 
 # sonos — Remote control

@@ -6,6 +6,18 @@ description: >
   rooms, zones, and scenes — including ad-hoc colour/mood configurations.
   Use when the user says anything about lights, rooms, zones, scenes,
   Helligkeit, Farbe, einschalten, ausschalten, or a mood description.
+metadata:
+  jenreh.registry/id: "jenreh:jenreh-tiberio"
+  jenreh.registry/kind: "local"
+  jenreh.registry/version: "0.1.0"
+  jenreh.registry/source-marketplace: "jenreh/agent-skills"
+  jenreh.registry/source-commit: "eb24764cea7639b9015655a8da5b0f46f5840c75"
+  jenreh.registry/source-license: "MIT"
+  jenreh.registry/source-path: "plugins/jenreh-tiberio/skills/huehub"
+  jenreh.registry/source-digest: "fee954476df209776da48977b2463515bba68c336c08220b27f6da583871817f"
+  jenreh.registry/risk-tier: "standard"
+  jenreh.registry/data-classification: "internal"
+  jenreh.registry/supported-channels: "beta,stable"
 ---
 
 # huehub Skill

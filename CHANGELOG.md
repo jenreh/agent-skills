@@ -5,8 +5,24 @@ All notable changes to this repo are documented here. Format loosely follows
 
 ## [Unreleased]
 
+### Added
+
+- `jenreh-tiberio` 0.1.0: home automation plugin (`harmonyhub`, `homekit`, `huehub`, `sonos`),
+  listed in both marketplaces.
+- `jenreh-python` 0.7.0: `python-architecture` and `python-documentation` skills. The
+  `code-simplifier` agent is linked for Copilot, and the `context7` server in `.mcp.json`
+  uses the Agent Plugins transport name `streamable-http`.
+
+### Removed
+
+- The `atlassian` plugin and the `campaign-strategist` skill (with its license), from both
+  marketplaces, the plugin manifests and the flat `skills/` view.
+- `jenreh-core` 0.6.0: the `context7` server. `jenreh-python` provides it now, so install
+  that plugin to keep it. `boost` and `code-cleanup` pre-approve the new tool names.
+
 ### Changed
 
+- `jenreh-reflex` 0.4.2: `appkit-user` 1.3.
 - The repo is now a curated marketplace managed by
   [skill-dojo](https://github.com/jenreh/skill-dojo) (pinned by git commit until its first
   release). `registry/` tracks every plugin as a `local` item, `registry/lock.json` pins
@@ -15,7 +31,7 @@ All notable changes to this repo are documented here. Format loosely follows
   `task validate`, `task build`, `task build:check` and `task lock:refresh` call
   skill-dojo, and `.github/workflows/validate-marketplace.yml` replaces `validate.yml`.
   `add-skills.sh` is replaced by `skill-dojo vendor`.
-- MCP servers are pinned to exact versions: `@upstash/context7-mcp@4.7.3`,
+- Local MCP servers are pinned to exact versions:
   `@mettamatt/code-reasoning@0.8.1`, `duckduckgo-mcp-server==0.7.0` (jenreh-core),
   `chrome-devtools-mcp@1.13.0`, `@playwright/mcp@0.0.86` (jenreh-reflex).
 

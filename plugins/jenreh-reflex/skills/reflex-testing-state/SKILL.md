@@ -9,14 +9,15 @@ argument-hint: "[state class or file]"
 metadata:
   jenreh.registry/id: "jenreh:jenreh-reflex"
   jenreh.registry/kind: "local"
-  jenreh.registry/version: "0.4.1"
+  jenreh.registry/version: "0.4.2"
   jenreh.registry/source-marketplace: "jenreh/agent-skills"
-  jenreh.registry/source-commit: "43748cbfd1e10079f1c194be5f68b1de59dc359b"
+  jenreh.registry/source-commit: "eb24764cea7639b9015655a8da5b0f46f5840c75"
   jenreh.registry/source-license: "MIT"
   jenreh.registry/source-path: "plugins/jenreh-reflex/skills/reflex-testing-state"
-  jenreh.registry/source-digest: "805c8a72966e3428da7a0f31a41889eabeb2768e790e0e23032a1168defb8727"
+  jenreh.registry/source-digest: "9217a05d97e12f680c65f647f33e1fedbcf58e1b32df5553905bd68e50276c90"
   jenreh.registry/risk-tier: "standard"
   jenreh.registry/data-classification: "internal"
+  jenreh.registry/supported-channels: "beta,stable"
 ---
 
 # Testing Reflex State
