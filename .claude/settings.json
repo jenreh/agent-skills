@@ -1,0 +1,9 @@
+{
+  "enabledPlugins": {
+    "jenreh-agents@jenreh": true,
+    "jenreh-graphdb@jenreh": true,
+    "jenreh-python@jenreh": true,
+    "jenreh-core@jenreh": true,
+    "jenreh-terraform@jenreh": true
+  }
+}

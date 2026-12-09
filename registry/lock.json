@@ -3138,8 +3138,8 @@
       "files": {
         ".claude-plugin/plugin.json": {
           "mode": "100644",
-          "normalizedSha256": "45be0aa275a9f5bcbdf03d8f8f874bf190aabb901978f07b25fc315310791792",
-          "sha256": "22bf352676f4b877d23d01583dc2e9f8aa7c3021c35d22860ef3e59d62f1a84a"
+          "normalizedSha256": "ca8dce4c52a51ed9e7b165140c451a13e6ee4be064b2a160c21b407615329d57",
+          "sha256": "3c944c7a5e6bd84c803ae58a426cca31a980ddc4acf17638ed21ca0fd317908b"
         },
         ".mcp.json": {
           "mode": "100644",
@@ -3157,10 +3157,51 @@
           "mode": "120000",
           "sha256": "037fda53525563fb89230704794a06db1150204ca28ce80697a637121c3ed3f9"
         },
+        "skills/appkit-copilotkit/SKILL.md": {
+          "mode": "100644",
+          "normalizedSha256": "e4df3471666b249e9b318b9940a5dd76f60ae69021b09993193cae01049dd54a",
+          "sha256": "e74a77b22064500144ddc7e9ddd14bc2b50731e41c99de8eae4680f8edec936a"
+        },
+        "skills/appkit-copilotkit/agents/openai.yaml": {
+          "mode": "100644",
+          "sha256": "4f1e744c5314f458b0b8854f3a4b554c34091b9adfed269bfce43d48bb5579fc"
+        },
+        "skills/appkit-copilotkit/assets/jenreh.svg": {
+          "mode": "100644",
+          "sha256": "cf7386fe6c158ef6f941a6889eb1ecf31669fc7a1c9b0f403d39ac046d88970c"
+        },
+        "skills/appkit-copilotkit/evals/evals.json": {
+          "mode": "100644",
+          "sha256": "270c448686b972faa1ab05c6d163b96d3f549c2cbac35850e1339c92b2635128"
+        },
+        "skills/appkit-copilotkit/references/components.md": {
+          "mode": "100644",
+          "sha256": "d91539bf490ba95732a234af08d99871594bcd5faa4d959609702008c982b8da"
+        },
+        "skills/appkit-copilotkit/references/example-route-planner.md": {
+          "mode": "100644",
+          "sha256": "76f72b2910ee6a6d3610ffa0ee0b2d6e1d36414999cfd89c515ae2a5bd8b92b5"
+        },
+        "skills/appkit-copilotkit/references/runtime.md": {
+          "mode": "100644",
+          "sha256": "2eed2efe9ed8a9343ebc0a13c28085a2dce50dbb376f9f805ba27f4e1c9741eb"
+        },
+        "skills/appkit-copilotkit/references/shared-state.md": {
+          "mode": "100644",
+          "sha256": "186b6effcb1083f05a178d5953a2ed87f64b87a05695ff6dd46b47ec45c9e269"
+        },
+        "skills/appkit-copilotkit/references/testing.md": {
+          "mode": "100644",
+          "sha256": "c25613d4ea8aad8a8700cacfb4c63920c3bf48fc9bcce9a8899d32293d2421ef"
+        },
+        "skills/appkit-copilotkit/references/tools.md": {
+          "mode": "100644",
+          "sha256": "df5000f361873ee790512102abf45179e12286aacc01e5b99d3b3c6c06c62e45"
+        },
         "skills/appkit-mantine-reference/SKILL.md": {
           "mode": "100644",
-          "normalizedSha256": "3f87f1c39749321032d42635bf15acea6d71dbbb2f1826f9612972f104e815b6",
-          "sha256": "85bff57311b9b4034380235be1a2ccc5e266ca2bf34ec3ecaaf0720f00e6e63f"
+          "normalizedSha256": "6e1d04647a3730bb61d0cd415d3a40eb71802690f77af3cb858ef37e9bdaf3cb",
+          "sha256": "cd04c22bb16e6794c0a4d9f19f511a458ec248436c61ad15b33e4bd21adb6f3b"
         },
         "skills/appkit-mantine-reference/agents/openai.yaml": {
           "mode": "100644",
@@ -3172,7 +3213,7 @@
         },
         "skills/appkit-mantine-reference/references/charts.md": {
           "mode": "100644",
-          "sha256": "94a0dcc934d7937fdbd5141bc3744006395ac4784aadbd620faacff9a1a2e3af"
+          "sha256": "d515ff8aeaf2ceae3591e7214b8c35f84d98d9b68cbfbe128543fbe9df83a91e"
         },
         "skills/appkit-mantine-reference/references/data-display.md": {
           "mode": "100644",
@@ -3212,7 +3253,7 @@
         },
         "skills/appkit-mantine-reference/references/maps.md": {
           "mode": "100644",
-          "sha256": "8666b114722a4df36ce9fdb3d457901f60ed6e67b20d6666a96a96b55ecdcfa2"
+          "sha256": "331968223185491748fe28e483fb0ab3ac9cb262a59ddfd782aaf2fc104220f9"
         },
         "skills/appkit-mantine-reference/references/menu.md": {
           "mode": "100644",
@@ -3248,8 +3289,8 @@
         },
         "skills/appkit-user/SKILL.md": {
           "mode": "100644",
-          "normalizedSha256": "6df8209594697545b514e6500ab53a9b22103cd762a3063c47b25833d9bbaba8",
-          "sha256": "4b8ae407766c131d96e46320081edcfcf002ee45a02692299eaecc772522d314"
+          "normalizedSha256": "643a48009e50160ff9a78b74d9eedf070f617967b57373eb7553e15134ba7323",
+          "sha256": "2dd8559dcd5c54fc908d36afcc5ba2f27597403f70dd7458a680cfae66e86a5d"
         },
         "skills/appkit-user/agents/openai.yaml": {
           "mode": "100644",
@@ -3262,7 +3303,7 @@
         "skills/reflex-docs/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "1f93070aeca261cdddb055170a90f32be58beb7aee44ac4f5cb06c99f0ea5c6b",
-          "sha256": "9518e9bc2985bb57bb82e8b796bd8e6d2323638a38e0601ba556f633d8133016"
+          "sha256": "1ec732ccef1986bda3a09a672eef01c0b99f5d53fda639b7f35175176e87c97c"
         },
         "skills/reflex-docs/agents/openai.yaml": {
           "mode": "100644",
@@ -3275,7 +3316,7 @@
         "skills/reflex-state-and-architecture/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "9609103acfe50619a1de545fd93dea25dd407835d5475947a7b11dd340cca836",
-          "sha256": "40651a0e081903916f97356c5dba7c2f6884c60e0c1d3190386508240ac66f80"
+          "sha256": "a142606f610ab51c363b683657a254d416545cf6bba7075045ffb5d1452dbd56"
         },
         "skills/reflex-state-and-architecture/agents/openai.yaml": {
           "mode": "100644",
@@ -3316,7 +3357,7 @@
         "skills/reflex-testing-state/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "ee66f5bdd38cf4edf81d5a818e4dc70846d35999a9746f15b8d17eca5901bac1",
-          "sha256": "6c70739612e1391832d96333d930df7836d79a03472b3700454f354a63f934ef"
+          "sha256": "70ed0321246ffa51f9203f6b8c5ca593376bfc29c7b993ef50ef7c266aa56cd0"
         },
         "skills/reflex-testing-state/agents/openai.yaml": {
           "mode": "100644",
@@ -3338,9 +3379,9 @@
       "generated": [],
       "kind": "local",
       "parts": [],
-      "treeSha256": "9217a05d97e12f680c65f647f33e1fedbcf58e1b32df5553905bd68e50276c90",
+      "treeSha256": "9f7834033deb1d34cffdb1c17b58797fb3f986363c04024cf9e8591f9fa5e75e",
       "upstream": {
-        "commit": "eb24764cea7639b9015655a8da5b0f46f5840c75",
+        "commit": "6107bdc82a61cd4d88a432748cdc9e31914665c1",
         "path": "plugins/jenreh-reflex",
         "repository": "jenreh/agent-skills"
       }

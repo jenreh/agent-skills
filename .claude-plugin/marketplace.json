@@ -51,8 +51,8 @@
     {
       "name": "jenreh-reflex",
       "source": "./plugins/jenreh-reflex",
-      "description": "reflex.dev / AppKit web skills: appkit-mantine-reference, appkit-user, reflex-docs, reflex-state-and-architecture, reflex-testing-state.",
-      "version": "0.4.2",
+      "description": "reflex.dev / AppKit web skills: appkit-copilotkit, appkit-mantine-reference, appkit-user, reflex-docs, reflex-state-and-architecture, reflex-testing-state.",
+      "version": "0.5.0",
       "author": { "name": "Jens Rehpöhler" },
       "license": "MIT"
     },

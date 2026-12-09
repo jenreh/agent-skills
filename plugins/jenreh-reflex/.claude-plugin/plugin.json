@@ -1,22 +1,22 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "jenreh-reflex",
-  "description": "reflex.dev / AppKit web skills: appkit-mantine-reference, appkit-user, reflex-docs, reflex-state-and-architecture, reflex-testing-state.",
-  "version": "0.4.2",
+  "description": "reflex.dev / AppKit web skills: appkit-copilotkit, appkit-mantine-reference, appkit-user, reflex-docs, reflex-state-and-architecture, reflex-testing-state.",
+  "version": "0.5.0",
   "author": { "name": "Jens Rehpöhler" },
   "homepage": "https://github.com/jenreh/agent-skills",
   "repository": "https://github.com/jenreh/agent-skills",
   "license": "MIT",
-  "keywords": ["agent-skills", "claude-code", "reflex", "python", "frontend"],
+  "keywords": ["agent-skills", "claude-code", "reflex", "python", "frontend", "copilotkit"],
   "dependencies": [{ "name": "jenreh-core" }, { "name": "jenreh-python" }],
   "extensions": {
     "com.jenreh.registry": {
       "registryId": "jenreh:jenreh-reflex",
       "kind": "local",
       "upstreamMarketplace": "jenreh/agent-skills",
-      "upstreamCommit": "eb24764cea7639b9015655a8da5b0f46f5840c75",
+      "upstreamCommit": "6107bdc82a61cd4d88a432748cdc9e31914665c1",
       "upstreamLicense": "MIT",
-      "sourceDigest": "9217a05d97e12f680c65f647f33e1fedbcf58e1b32df5553905bd68e50276c90",
+      "sourceDigest": "9f7834033deb1d34cffdb1c17b58797fb3f986363c04024cf9e8591f9fa5e75e",
       "riskTier": "standard",
       "dataClassification": "internal",
       "supportedChannels": [
@@ -28,7 +28,7 @@
       "interface": {
         "displayName": "jenreh Reflex",
         "shortDescription": "Build reflex.dev apps with AppKit and Mantine",
-        "longDescription": "reflex.dev / AppKit web skills: appkit-mantine-reference, appkit-user, reflex-docs, reflex-state-and-architecture, reflex-testing-state.",
+        "longDescription": "reflex.dev / AppKit web skills: appkit-copilotkit, appkit-mantine-reference, appkit-user, reflex-docs, reflex-state-and-architecture, reflex-testing-state.",
         "developerName": "Jens Rehpöhler",
         "category": "Coding",
         "websiteURL": "https://github.com/jenreh/agent-skills",

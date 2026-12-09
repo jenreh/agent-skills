@@ -3,16 +3,16 @@ name: appkit-mantine-reference
 description: "MUST invoke when generating mn.* based UIs or the user asks how to use, configure, or debug any mn.* or appkit_mantine component. appkit_mantine is NOT in Claude's training data — always use this skill rather than guessing at APIs. Covers building forms, tables, drawers, modals, tooltips, color pickers, date/time pickers, charts, and navigation; looking up correct props; debugging on_change handler types (NumberInput sends float|str, DateInput sends str|\"\"); troubleshooting component quirks like tooltips on disabled elements, overlays not closing, or props having no effect. Targets Mantine 9.7.3 on Reflex 0.10."
 metadata:
   author: jens-rehpoehler
-  version: "1.9"
+  version: "1.10"
   license: MIT
   jenreh.registry/id: "jenreh:jenreh-reflex"
   jenreh.registry/kind: "local"
-  jenreh.registry/version: "0.4.2"
+  jenreh.registry/version: "0.5.0"
   jenreh.registry/source-marketplace: "jenreh/agent-skills"
-  jenreh.registry/source-commit: "eb24764cea7639b9015655a8da5b0f46f5840c75"
+  jenreh.registry/source-commit: "6107bdc82a61cd4d88a432748cdc9e31914665c1"
   jenreh.registry/source-license: "MIT"
   jenreh.registry/source-path: "plugins/jenreh-reflex/skills/appkit-mantine-reference"
-  jenreh.registry/source-digest: "9217a05d97e12f680c65f647f33e1fedbcf58e1b32df5553905bd68e50276c90"
+  jenreh.registry/source-digest: "9f7834033deb1d34cffdb1c17b58797fb3f986363c04024cf9e8591f9fa5e75e"
   jenreh.registry/risk-tier: "standard"
   jenreh.registry/data-classification: "internal"
   jenreh.registry/supported-channels: "beta,stable"

@@ -22,6 +22,13 @@ All notable changes to this repo are documented here. Format loosely follows
 
 ### Changed
 
+- `jenreh-reflex` 0.5.0: new `appkit-copilotkit` 1.0 skill (CopilotKit chat UI, Python
+  AG-UI runtime, frontend tools, human-in-the-loop, shared state, testing).
+  `appkit-user` 1.4 documents `protected_routes`, `session_filter_state`, `public_states`
+  and the event access markers (`@admin_state`, `@public_event`, `@public_state`).
+  `appkit-mantine-reference` 1.10: `mn.map` `bounds` / `bounds_padding` /
+  `bounds_max_zoom`, marker labels go inside `mn.marker.content`, and the
+  `bars_list` data keys are `name` / `value`.
 - `jenreh-reflex` 0.4.2: `appkit-user` 1.3.
 - The repo is now a curated marketplace managed by
   [skill-dojo](https://github.com/jenreh/skill-dojo) (pinned by git commit until its first
