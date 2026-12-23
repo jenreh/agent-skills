@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 232" width="760" height="232" role="img" aria-labelledby="title desc">
+  <title id="title">What happens at startup</title>
+  <desc id="desc">Four steps. The import loads .env and fixes the configuration folder. configure reads the sources and the secrets. The registry stores the sections. The first session creates the engine.</desc>
+  <style>
+    .bg { fill: url(#paper); stroke: #e3e6ee; }
+    .zone { fill: #ffffff; fill-opacity: .55; stroke: #d5d9e4; stroke-dasharray: 2 4; }
+    .box { fill: #ffffff; stroke: #dde1ea; }
+    .main { fill: url(#ink); stroke: #1a2340; }
+    .stop { fill: #fdf5f4; stroke: #dcaea9; }
+    .rule { stroke: #c2a15f; stroke-width: 2; }
+    .line { fill: none; stroke: #7c859b; stroke-width: 1.3; }
+    .gold { stroke: #b08d48; }
+    .bad { stroke: #b8574e; }
+    .life { stroke: #d0d5e1; stroke-dasharray: 2 4; }
+    .dash { stroke-dasharray: 4 4; }
+    .tip { fill: #7c859b; }
+    .tip-gold { fill: #b08d48; }
+    .tip-bad { fill: #b8574e; }
+    text { font: 12.5px Inter, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #5b6479; }
+    .title { font-size: 14.5px; font-weight: 600; fill: #182036; letter-spacing: -.1px; }
+    .label { font-size: 12px; fill: #454e65; }
+    .zone-name { font-size: 10.5px; font-weight: 600; letter-spacing: 1.6px; fill: #866a2e; }
+    .num { font-size: 12.5px; font-weight: 600; fill: #866a2e; }
+    .code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; }
+    .main-title { fill: #ffffff; }
+    .main-text { fill: #c6cde0; }
+    .red { fill: #9c3f37; }
+    @media (prefers-color-scheme: dark) {
+      .bg { stroke: #2b3040; }
+      .p1 { stop-color: #1b1f2b; }
+      .p2 { stop-color: #14171f; }
+      .i1 { stop-color: #33416b; }
+      .i2 { stop-color: #232d4c; }
+      .zone { fill: #ffffff; fill-opacity: .025; stroke: #3b4257; }
+      .box { fill: #232836; stroke: #394056; }
+      .main { stroke: #5a6a9c; }
+      .stop { fill: #35252a; stroke: #8a5450; }
+      .rule { stroke: #d9b978; }
+      .line { stroke: #8d97b0; }
+      .gold { stroke: #d0ae69; }
+      .bad { stroke: #de8a82; }
+      .life { stroke: #3f465b; }
+      .tip { fill: #8d97b0; }
+      .tip-gold { fill: #d0ae69; }
+      .tip-bad { fill: #de8a82; }
+      text { fill: #a3acc2; }
+      .title { fill: #eef0f7; }
+      .label { fill: #c3cade; }
+      .zone-name, .num { fill: #d9b978; }
+      .main-title { fill: #ffffff; }
+      .main-text { fill: #c6cde0; }
+      .red { fill: #f0a7a0; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop class="p1" offset="0" stop-color="#fcfdfe"/><stop class="p2" offset="1" stop-color="#f3f5f9"/></linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="0" y2="1"><stop class="i1" offset="0" stop-color="#2a3558"/><stop class="i2" offset="1" stop-color="#1a2340"/></linearGradient>
+    <filter id="lift" x="-10%" y="-20%" width="120%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#10182f" flood-opacity=".09"/></filter>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="tip" d="M0 1 L10 5 L0 9 z"/></marker>
+    <marker id="tip-gold" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="tip-gold" d="M0 1 L10 5 L0 9 z"/></marker>
+    <marker id="tip-bad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="tip-bad" d="M0 1 L10 5 L0 9 z"/></marker>
+  </defs>
+  <rect class="bg" x=".5" y=".5" width="759" height="231" rx="14"/>
+  <path class="line gold" d="M50 44 H710"/>
+  <circle class="main" cx="108" cy="44" r="15"/>
+  <text x="108" y="48.5" class="title main-title" text-anchor="middle">1</text>
+  <rect class="box" x="24" y="80" width="169" height="118" rx="9" filter="url(#lift)"/>
+  <text x="108.5" y="117" class="title" text-anchor="middle">Import</text>
+  <text x="108.5" y="136" class="code" text-anchor="middle">appkit_commons</text>
+  <text x="108.5" y="153" text-anchor="middle">loads .env and notes</text>
+  <text x="108.5" y="170" text-anchor="middle">the current folder</text>
+  <circle class="main" cx="289" cy="44" r="15"/>
+  <text x="289" y="48.5" class="title main-title" text-anchor="middle">2</text>
+  <rect class="box" x="205" y="80" width="169" height="118" rx="9" filter="url(#lift)"/>
+  <text x="289.5" y="117" class="title" text-anchor="middle">Configure</text>
+  <text x="289.5" y="136" class="code" text-anchor="middle">configure()</text>
+  <text x="289.5" y="153" text-anchor="middle">reads the sources</text>
+  <text x="289.5" y="170" text-anchor="middle">and the secrets</text>
+  <circle class="main" cx="470" cy="44" r="15"/>
+  <text x="470" y="48.5" class="title main-title" text-anchor="middle">3</text>
+  <rect class="box" x="386" y="80" width="169" height="118" rx="9" filter="url(#lift)"/>
+  <text x="470.5" y="117" class="title" text-anchor="middle">Register</text>
+  <text x="470.5" y="136" class="code" text-anchor="middle">service_registry()</text>
+  <text x="470.5" y="153" text-anchor="middle">holds every section</text>
+  <text x="470.5" y="170" text-anchor="middle">by its class</text>
+  <circle class="main" cx="651" cy="44" r="15"/>
+  <text x="651" y="48.5" class="title main-title" text-anchor="middle">4</text>
+  <rect class="box" x="567" y="80" width="169" height="118" rx="9" filter="url(#lift)"/>
+  <text x="651.5" y="117" class="title" text-anchor="middle">First use</text>
+  <text x="651.5" y="136" class="code" text-anchor="middle">get_session_manager()</text>
+  <text x="651.5" y="153" text-anchor="middle">creates the engine</text>
+  <text x="651.5" y="170" text-anchor="middle">and keeps it</text>
+</svg>

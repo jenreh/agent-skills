@@ -75,8 +75,8 @@
     {
       "name": "jenreh-tools",
       "source": "./plugins/jenreh-tools",
-      "description": "Developer tool skills: commit-msg, create-readme, drawio-skill, mermaid-skill, release.",
-      "version": "0.1.0",
+      "description": "Developer tool skills: commit-msg, create-readme, docs-diagrams, drawio-skill, mermaid-skill, release.",
+      "version": "0.2.0",
       "author": { "name": "Jens Rehpöhler" },
       "license": "MIT"
     }

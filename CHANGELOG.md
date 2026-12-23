@@ -13,6 +13,10 @@ All notable changes to this repo are documented here. Format loosely follows
   `code-simplifier` agent is linked for Copilot, and the `context7` server in `.mcp.json`
   uses the Agent Plugins transport name `streamable-http`.
 
+- `jenreh-tools` 0.2.0: `docs-diagrams` skill. It draws the SVG diagrams for project
+  documentation in the look of appkit-commons and appkit-user, with a script that inserts
+  the shared style, checks the layout and renders light and dark previews.
+
 ### Removed
 
 - The `atlassian` plugin and the `campaign-strategist` skill (with its license), from both
@@ -22,6 +26,7 @@ All notable changes to this repo are documented here. Format loosely follows
 
 ### Changed
 
+- `mermaid-skill` sends diagrams in project documentation to `docs-diagrams`.
 - `jenreh-reflex` 0.5.0: new `appkit-copilotkit` 1.0 skill (CopilotKit chat UI, Python
   AG-UI runtime, frontend tools, human-in-the-loop, shared state, testing).
   `appkit-user` 1.4 documents `protected_routes`, `session_filter_state`, `public_states`

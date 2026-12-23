@@ -124,7 +124,7 @@ for what each file carries and the one accepted deviation.
 /plugin install jenreh-reflex@jenreh      # appkit + reflex skills
 /plugin install jenreh-terraform@jenreh   # terraform-*
 /plugin install jenreh-tiberio@jenreh     # harmonyhub, homekit, huehub, sonos
-/plugin install jenreh-tools@jenreh       # commit-msg, release, drawio, mermaid, …
+/plugin install jenreh-tools@jenreh       # commit-msg, release, docs-diagrams, drawio, …
 ```
 
 **GitHub Copilot CLI** (and picked up automatically by VS Code's Agent Plugins view):

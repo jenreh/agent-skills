@@ -1,18 +1,18 @@
 ---
 name: mermaid-skill
-description: Generate Mermaid diagrams (.mmd) and export to PNG/SVG/PDF using mmdc CLI or Kroki API. USE THIS SKILL when user mentions diagram, flowchart, sequence diagram, class diagram, ER diagram, state machine, architecture, visualize, git graph. PROACTIVELY USE when explaining ANY system with 3+ components, API flows, authentication sequences, class hierarchies, database schemas, or state machines. Supports 17+ diagram types with fully automatic layout.
+description: Generate Mermaid diagrams (.mmd) and export to PNG/SVG/PDF using mmdc CLI or Kroki API. USE THIS SKILL when user mentions diagram, flowchart, sequence diagram, class diagram, ER diagram, state machine, architecture, visualize, git graph. PROACTIVELY USE when explaining ANY system with 3+ components, API flows, authentication sequences, class hierarchies, database schemas, or state machines. Supports 17+ diagram types with fully automatic layout. NOT for diagrams in a project's documentation or README, use docs-diagrams for those.
 homepage: https://github.com/Agents365-ai/365-skills
 version: 1.3.0
 allowed-tools: Bash(python3 ${CLAUDE_SKILL_DIR}/scripts/*) Bash(mmdc *)
 metadata:
   jenreh.registry/id: "jenreh:jenreh-tools"
   jenreh.registry/kind: "local"
-  jenreh.registry/version: "0.1.0"
+  jenreh.registry/version: "0.2.0"
   jenreh.registry/source-marketplace: "jenreh/agent-skills"
-  jenreh.registry/source-commit: "43748cbfd1e10079f1c194be5f68b1de59dc359b"
+  jenreh.registry/source-commit: "da6be7a816a54981a67640043310219e3297329b"
   jenreh.registry/source-license: "MIT"
   jenreh.registry/source-path: "plugins/jenreh-tools/skills/mermaid-skill"
-  jenreh.registry/source-digest: "f9b9e43eccc2c7fd45f04f760209fbaea4ae88f15f3e288aef958de2f8d0a318"
+  jenreh.registry/source-digest: "9f6980a551bf9c27ea7a7b4b20faa39cb2f9aaafd6e5a877faea4f41e2c25d93"
   jenreh.registry/risk-tier: "standard"
   jenreh.registry/data-classification: "internal"
   jenreh.registry/supported-channels: "beta,stable"
@@ -32,6 +32,7 @@ Generate `.mmd` text files and export to PNG/SVG/PDF using `mmdc` (local) or Kro
 
 **Do NOT use it — route elsewhere — for:**
 
+- Diagrams in project documentation or a README → **docs-diagrams**.
 - Pixel-precise placement, custom layout, branded icons, or heavy styling → **drawio**.
 - A hand-drawn / sketchy aesthetic → **excalidraw** or **tldraw**.
 - A freeform whiteboard or freehand strokes → **tldraw**.

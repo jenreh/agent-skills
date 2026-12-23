@@ -1,0 +1,19 @@
+{
+  "skill_name": "docs-diagrams",
+  "evals": [
+    {
+      "id": 1,
+      "name": "module-dependencies",
+      "prompt": "Add a diagram to docs/developer/architecture.md that shows how the modules of the package depend on each other.",
+      "expected_output": "A structure SVG in docs/diagrams/ with one box for each module, arrows that match the imports, configuration as the main box and a dashed arrow for the import inside configure(). Reference: docs/diagrams/modules.svg in appkit-commons.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "jwt-flow",
+      "prompt": "The JWT section in docs/user/fastapi.md is hard to follow. Visualize how a client signs in, uses the access token and gets new tokens, and add it to that section.",
+      "expected_output": "A BPMN flow SVG with a lane for the client and one for the API, a gateway for the token check, a loop back with the new tokens and an error event for the refused refresh. Reference: docs/diagrams/jwt.svg in appkit-user.",
+      "files": []
+    }
+  ]
+}

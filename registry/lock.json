@@ -3661,8 +3661,8 @@
       "files": {
         ".claude-plugin/plugin.json": {
           "mode": "100644",
-          "normalizedSha256": "ff140b563de80632df54e1bbf9b1aeafa71fb22052601d8a943ac543dc11d86c",
-          "sha256": "d8293446297e0a5d96318134d275341f8e9424e8858854d20ef558ef8d727979"
+          "normalizedSha256": "c810995d25e64c3e924c0b2bd95148526062e3186030284a4a86dad37f29b149",
+          "sha256": "c480d6a9ca33602313ffbf181ec3822f0ab770e816f193d3d7ba09dad4c21ee3"
         },
         "assets/jenreh.svg": {
           "mode": "100644",
@@ -3675,7 +3675,7 @@
         "skills/commit-msg/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "75c8e901164d6b8ffa1fbe23985002a3599f810ab8a7fdb5223de3411a6654b4",
-          "sha256": "28208dd0f85648058b96b33fca6fb9501f07dccb2d824546af63b1962585a60d"
+          "sha256": "9218af610705e4e17f6dc897d51421faf3957e455a20b86671036e462887f579"
         },
         "skills/commit-msg/agents/openai.yaml": {
           "mode": "100644",
@@ -3688,7 +3688,7 @@
         "skills/create-readme/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "c55f8c57a8745224464832e4d29ea261e1313b7c6719aefda2e1a5e94c518441",
-          "sha256": "1e16c415abfd4f6979dc36469878a16be129827571bbd6b5edffd5372abbb3dd"
+          "sha256": "7799543b05c961733f5baeb32727f97218285db15c6e25c2b902414f8e7e2684"
         },
         "skills/create-readme/agents/openai.yaml": {
           "mode": "100644",
@@ -3698,6 +3698,79 @@
           "mode": "100644",
           "sha256": "cf7386fe6c158ef6f941a6889eb1ecf31669fc7a1c9b0f403d39ac046d88970c"
         },
+        "skills/docs-diagrams/SKILL.md": {
+          "mode": "100644",
+          "normalizedSha256": "70dbdfd14da53cb6c85e43d7589a25ec5ed62bb15870979398b4dbeeb5cfe4e7",
+          "sha256": "ba526b342908ebc79b1e1f41349f2a1c630373f0ab7575be515939c1265b06b1"
+        },
+        "skills/docs-diagrams/agents/openai.yaml": {
+          "mode": "100644",
+          "sha256": "6cfa4103cec402443c54d45853bb400366beafd3073a23b30a9931f93fcaa2e1"
+        },
+        "skills/docs-diagrams/assets/flow-style.txt": {
+          "mode": "100644",
+          "sha256": "56a4591c9806660f96958fd2a819f489441967661ca618f949ae3bb47036d005"
+        },
+        "skills/docs-diagrams/assets/jenreh.svg": {
+          "mode": "100644",
+          "sha256": "cf7386fe6c158ef6f941a6889eb1ecf31669fc7a1c9b0f403d39ac046d88970c"
+        },
+        "skills/docs-diagrams/assets/structure-style.txt": {
+          "mode": "100644",
+          "sha256": "048b96fcd444720c4df77e23bc48a66d6bac4fcc994aad1bc975bab61b74ffa4"
+        },
+        "skills/docs-diagrams/evals/evals.json": {
+          "mode": "100644",
+          "sha256": "21a8033f1b7a678a8532dea075252b939d64a8a97c31e31ad033091e7a38d117"
+        },
+        "skills/docs-diagrams/examples/access.svg": {
+          "mode": "100644",
+          "sha256": "fde7dd09a327e687a564699eaa6e6db7a90e91540b85713e9faba5221a8f596f"
+        },
+        "skills/docs-diagrams/examples/approval.svg": {
+          "mode": "100644",
+          "sha256": "6c669ac72df660169ee97183b22c4ebee04b25e6c1f9f13117151907575e2b2f"
+        },
+        "skills/docs-diagrams/examples/login.svg": {
+          "mode": "100644",
+          "sha256": "c34d0e17e83925049d23da7f9bae649174ace4646423476c525f2d13f493d1a8"
+        },
+        "skills/docs-diagrams/examples/middleware-path.svg": {
+          "mode": "100644",
+          "sha256": "e039301e6cd160917ee915258130e63457553f3864c8c8cb2c87e520e0e4fe2c"
+        },
+        "skills/docs-diagrams/examples/overview.svg": {
+          "mode": "100644",
+          "sha256": "861396a3cc440ac0e72530e4d0af98279cf6a260ed3c39ad83e7dc5c30103d5e"
+        },
+        "skills/docs-diagrams/examples/packages.svg": {
+          "mode": "100644",
+          "sha256": "77490aef3470437547f9f74011dcf6addd52075e7a173bbe933866aea22cfc9a"
+        },
+        "skills/docs-diagrams/examples/release.svg": {
+          "mode": "100644",
+          "sha256": "ee6d32fe58e47d5162849706a51e679bd5652dfd57460db37f7853139d6a21b4"
+        },
+        "skills/docs-diagrams/examples/secret-lookup.svg": {
+          "mode": "100644",
+          "sha256": "c3c8b88e2cb057d2420c53da68ce00a11f6a85caaa8e40373ddd03978c2ed2af"
+        },
+        "skills/docs-diagrams/examples/startup.svg": {
+          "mode": "100644",
+          "sha256": "9a26dd98ee3b7c81f3324d9a8b43b453fd34abf156d4cc08363d522627d5e899"
+        },
+        "skills/docs-diagrams/references/flow.md": {
+          "mode": "100644",
+          "sha256": "e1e6bb396a4ab6f3dabc73b888ad5e2aec51bccb351f389f41eee599bb84a960"
+        },
+        "skills/docs-diagrams/references/structure.md": {
+          "mode": "100644",
+          "sha256": "26e4f995bc750ef5369cc9b17095b6411394b163259df1d8d47fd3ebc8861159"
+        },
+        "skills/docs-diagrams/scripts/diagram.py": {
+          "mode": "100644",
+          "sha256": "19ef0c1b6ea2abfc8ce13e16b3255e4e2856b86cd233135372720e1db709104c"
+        },
         "skills/drawio-skill/LICENSE": {
           "mode": "100644",
           "sha256": "0d43b46456eda48a9054fbfa915ac80e150f5db5cf90714eda710c02e1df461a"
@@ -3705,7 +3778,7 @@
         "skills/drawio-skill/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "75489c503bd3955d56bca604c840105dc9a29eb810ddd30605bb7aac717e5a3e",
-          "sha256": "0955daf852085ce0b36dfde2a2fbe4cdb2c5a0c40ea70f4cd4b6e486916f4310"
+          "sha256": "ac05936ab4a9a20aebd51f65ebedb77d5566a16bbe6aae0be53939ab2613733e"
         },
         "skills/drawio-skill/agents/openai.yaml": {
           "mode": "100644",
@@ -4025,8 +4098,8 @@
         },
         "skills/mermaid-skill/SKILL.md": {
           "mode": "100644",
-          "normalizedSha256": "cd61c68e4ac9c27664128295bf24b2001c07f4f5f818a245a1001cccd6022fd9",
-          "sha256": "179312f850d0be5c1bbb61d3afbc31b67b24a473cfcfa7f98f6f033ea0cde83e"
+          "normalizedSha256": "08e280b711f6f87d6737286f5f0e40eb1ea799fe97a58afefc4660a033af8455",
+          "sha256": "6d5171b280a66e0d6753fa3a1ccc025ce4c39341ea3ca2d7df6f8e58d2b74d88"
         },
         "skills/mermaid-skill/agents/openai.yaml": {
           "mode": "100644",
@@ -4079,7 +4152,7 @@
         "skills/release/SKILL.md": {
           "mode": "100644",
           "normalizedSha256": "955202f319bab41118f232960a9a5925ec773425a9c0350b0c2996ca1f20c723",
-          "sha256": "2d0514549b98923cdef3f84c0f118a4bf6032f26b40fa11f450c7da56cf9920f"
+          "sha256": "9192a6f46c062cc3b3adaf940e54affffa4eaf2af7e88c42b4f78d13cf5eea87"
         },
         "skills/release/agents/openai.yaml": {
           "mode": "100644",
@@ -4093,9 +4166,9 @@
       "generated": [],
       "kind": "local",
       "parts": [],
-      "treeSha256": "f9b9e43eccc2c7fd45f04f760209fbaea4ae88f15f3e288aef958de2f8d0a318",
+      "treeSha256": "9f6980a551bf9c27ea7a7b4b20faa39cb2f9aaafd6e5a877faea4f41e2c25d93",
       "upstream": {
-        "commit": "43748cbfd1e10079f1c194be5f68b1de59dc359b",
+        "commit": "da6be7a816a54981a67640043310219e3297329b",
         "path": "plugins/jenreh-tools",
         "repository": "jenreh/agent-skills"
       }
