@@ -1,5 +1,5 @@
 {
-  "skill_name": "docs-diagrams",
+  "skill_name": "svg-diagrams",
   "evals": [
     {
       "id": 1,
@@ -13,6 +13,20 @@
       "name": "jwt-flow",
       "prompt": "The JWT section in docs/user/fastapi.md is hard to follow. Visualize how a client signs in, uses the access token and gets new tokens, and add it to that section.",
       "expected_output": "A BPMN flow SVG with a lane for the client and one for the API, a gateway for the token check, a loop back with the new tokens and an error event for the refused refresh. Reference: docs/diagrams/jwt.svg in appkit-user.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "name": "powerpoint-architecture",
+      "prompt": "I need a picture for a slide: our web shop sends orders to an order service, which stores them in PostgreSQL and tells the warehouse system. Dark blue slide background.",
+      "expected_output": "A structure SVG no wider than 760 px with four boxes, plus a dark export for PowerPoint as SVG and PNG with alt text. Nothing is written to docs/.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "name": "word-approval-process",
+      "prompt": "Draw our vacation approval for a Word document: the employee asks, the manager approves or refuses, HR books the days.",
+      "expected_output": "A BPMN flow SVG with three lanes and a gateway, sized for a portrait page, plus a light export as SVG and PNG with alt text.",
       "files": []
     }
   ]

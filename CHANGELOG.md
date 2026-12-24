@@ -34,8 +34,15 @@ All notable changes to this repo are documented here. Format loosely follows
 
 ### Changed
 
+- `jenreh-tools` 0.3.0: `docs-diagrams` is now `svg-diagrams` 2.0, a skill of its own that
+  draws diagrams for any target, not only for project documentation. The new `export`
+  command writes a plain SVG and a PNG for Word and PowerPoint, and `references/office.md`
+  covers sizes and options. The rules for project docs moved to `references/docs.md`.
+- `jenreh-python` 0.7.2: `python-documentation` refers to `svg-diagrams` and lists the
+  pypress menus. This repo is now the only home of `python-architecture` and
+  `python-documentation`.
 - `python-documentation` and `mermaid-skill` send diagrams in project documentation to
-  `docs-diagrams` instead of Mermaid.
+  `docs-diagrams` (now `svg-diagrams`) instead of Mermaid.
 - `jenreh-reflex` 0.6.0: new `appkit-a2ui` 1.0 skill (A2UI surfaces, the Express language,
   streaming, FastMCP helpers). `appkit-copilotkit` 1.1 covers A2UI surfaces in a chat.
   `appkit-mantine-reference` takes `public_path` from `appkit_auth`.

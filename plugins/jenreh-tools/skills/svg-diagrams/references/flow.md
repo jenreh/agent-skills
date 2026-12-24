@@ -4,7 +4,7 @@ Lanes, events, tasks and gateways. Boxes in a flow have no shadow, no second sty
 
 ## Canvas and grid
 
-- Width 920, or 1040 for more than six steps in a row. The pool is 16 px from the left and right, 20 px from the top and bottom.
+- Width 920, or 1040 for more than six steps in a row. For Word and slides, stay narrower: see `office.md`. The pool is 16 px from the left and right, 20 px from the top and bottom.
 - One lane for each one who acts: a person, an app, a service. Two to four lanes. The user is on top, then the parts in the order in which the call goes down.
 - A lane is 104 px high for tasks only, and about 180 px with failures below the tasks. It ends 12 to 24 px below its last element, so a lane without failures is not as high as one with them. Its name fits into its height, about 7 px per character.
 - Time runs from left to right. Each step has its own column, also when the lane changes. Columns are 122 to 144 px apart, so 18 to 40 px stay free for lines.

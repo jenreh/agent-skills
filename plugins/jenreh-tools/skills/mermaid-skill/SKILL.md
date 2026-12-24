@@ -1,6 +1,6 @@
 ---
 name: mermaid-skill
-description: Generate Mermaid diagrams (.mmd) and export to PNG/SVG/PDF using mmdc CLI or Kroki API. USE THIS SKILL when user mentions diagram, flowchart, sequence diagram, class diagram, ER diagram, state machine, architecture, visualize, git graph. PROACTIVELY USE when explaining ANY system with 3+ components, API flows, authentication sequences, class hierarchies, database schemas, or state machines. Supports 17+ diagram types with fully automatic layout. NOT for diagrams in a project's documentation or README, use docs-diagrams for those.
+description: Generate Mermaid diagrams (.mmd) and export to PNG/SVG/PDF using mmdc CLI or Kroki API. USE THIS SKILL when user mentions diagram, flowchart, sequence diagram, class diagram, ER diagram, state machine, architecture, visualize, git graph. PROACTIVELY USE when explaining ANY system with 3+ components, API flows, authentication sequences, class hierarchies, database schemas, or state machines. Supports 17+ diagram types with fully automatic layout. NOT for diagrams in a project's documentation or README, a Word document or slides, use svg-diagrams for those.
 homepage: https://github.com/Agents365-ai/365-skills
 version: 1.3.0
 allowed-tools: Bash(python3 ${CLAUDE_SKILL_DIR}/scripts/*) Bash(mmdc *)
@@ -20,7 +20,7 @@ Generate `.mmd` text files and export to PNG/SVG/PDF using `mmdc` (local) or Kro
 
 **Do NOT use it — route elsewhere — for:**
 
-- Diagrams in project documentation or a README → **docs-diagrams**.
+- Diagrams in project documentation, a README, a Word document or slides → **svg-diagrams**.
 - Pixel-precise placement, custom layout, branded icons, or heavy styling → **drawio**.
 - A hand-drawn / sketchy aesthetic → **excalidraw** or **tldraw**.
 - A freeform whiteboard or freehand strokes → **tldraw**.

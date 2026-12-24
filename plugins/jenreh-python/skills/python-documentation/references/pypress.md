@@ -56,7 +56,7 @@ pypress reads `title`, `order`, `outline`, `layout`, `sidebar`, `aside`, `prev`,
 
 ## Markdown features
 
-- Diagrams: SVG files in `docs/diagrams/`, drawn with the `docs-diagrams` skill and embedded as images with a relative path. pypress also renders fenced `mermaid` blocks. Use them only if that skill is not installed.
+- Diagrams: SVG files in `docs/diagrams/`, drawn with the `svg-diagrams` skill and embedded as images with a relative path. pypress also renders fenced `mermaid` blocks. Use them only if that skill is not installed.
 - Notes and warnings: GitHub alerts such as `> [!NOTE]` and `> [!WARNING]`. `:::` containers only render in pypress, so avoid them.
 - Raw HTML is rendered. Text in angle brackets such as `<name>` disappears unless it is in backticks.
 - Task list checkboxes are not a listed feature. Write checklists so they read well as plain lists.

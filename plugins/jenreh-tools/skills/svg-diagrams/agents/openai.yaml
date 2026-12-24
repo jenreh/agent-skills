@@ -1,6 +1,6 @@
 interface:
-  display_name: "Docs Diagrams"
-  short_description: "Draw SVG diagrams for project documentation"
+  display_name: "SVG Diagrams"
+  short_description: "Draw SVG diagrams for docs, Word, and slides"
   icon_small: "./assets/jenreh.svg"
   icon_large: "./assets/jenreh.svg"
   brand_color: "#4476AF"

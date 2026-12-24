@@ -4,7 +4,7 @@ Boxes, zones and arrows. The numbers come from the reference diagrams, so a new 
 
 ## Canvas and grid
 
-- Width 760 for a normal page. Use 800 to 960 for four or more columns. Height as needed, mostly 230 to 500.
+- Width 760 for a normal page. `office.md` has the sizes for Word and slides. Use 800 to 960 for four or more columns. Height as needed, mostly 230 to 500.
 - 24 px margin to the first box, 40 px if the boxes sit in a zone. Leave 24 px or more at the bottom.
 - Boxes in one row have the same height and the same y. Boxes in one column have the same width and the same center.
 - Box height 52 to 70: 56 for a title and one line. Add 17 for each further line.
@@ -25,7 +25,7 @@ A box. The title baseline is 24 below the top, the second line 19 lower, each fu
 <text x="150" y="67" text-anchor="middle">config.yaml and profiles</text>
 ```
 
-The main box: dark, with a gold rule of 28 px centered on its top edge (x is the center minus 14, y is the top plus 1). Every structure has one, for the subject of the page or, among states, the normal working state. Use several only if they are the same kind of thing, such as all parts that come from one library.
+The main box: dark, with a gold rule of 28 px centered on its top edge (x is the center minus 14, y is the top plus 1). Every structure has one, for the subject of the diagram or, among states, the normal working state. Use several only if they are the same kind of thing, such as all parts that come from one library.
 
 ```xml
 <rect class="main" x="40" y="236" width="680" height="56" rx="9" filter="url(#lift)"/>
@@ -90,4 +90,4 @@ If colors carry a meaning that the picture doesn't explain, add a legend: a 14 p
 
 **Tables of a database**: a box for each table with its purpose, not its columns. An arrow points to the table that the foreign key refers to. Use dashes for a link without a constraint. Group tables by owner in zones.
 
-**Numbers**: the reference diagrams have no charts. If a page needs one, draw horizontal bars as `box` rectangles, the one that matters as `main`, with the name on the left and the value as `code` at the end of each bar. Start all bars at zero, use one scale and name the unit in the title or the heading.
+**Numbers**: the reference diagrams have no charts. If a diagram needs one, draw horizontal bars as `box` rectangles, the one that matters as `main`, with the name on the left and the value as `code` at the end of each bar. Start all bars at zero, use one scale and name the unit in the title or the heading.

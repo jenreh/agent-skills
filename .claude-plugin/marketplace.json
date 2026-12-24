@@ -44,7 +44,7 @@
       "name": "jenreh-python",
       "source": "./plugins/jenreh-python",
       "description": "Python skills: python-architecture, python-coding, python-clean-code, python-documentation, appkit-commons, code-cleanup, code-review-high, code-simplifier, docker-multi-stage, github-actions-cicd, systematic-debugging, test-driven-development.",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "author": { "name": "Jens Rehpöhler" },
       "license": "MIT"
     },
@@ -75,8 +75,8 @@
     {
       "name": "jenreh-tools",
       "source": "./plugins/jenreh-tools",
-      "description": "Developer tool skills: commit-msg, create-readme, docs-diagrams, drawio-skill, mermaid-skill, release.",
-      "version": "0.2.0",
+      "description": "Developer tool skills: commit-msg, create-readme, drawio-skill, mermaid-skill, release, svg-diagrams.",
+      "version": "0.3.0",
       "author": { "name": "Jens Rehpöhler" },
       "license": "MIT"
     }

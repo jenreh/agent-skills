@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Style, check and render the SVG diagrams of a project's documentation.
+"""Style, check, render and export hand-written SVG diagrams.
 
     diagram.py style  FILE...              insert or restore the shared <style> and <defs>
     diagram.py check  FILE... [--docs DIR] report broken rules, exit 1 on errors
     diagram.py render FILE... [--out DIR]  write <name>-light.png and <name>-dark.png
+    diagram.py export FILE... [--out DIR]  write a plain SVG and a PNG for Word and PowerPoint
 
-Standard library only. render needs rsvg-convert or Chrome.
+Standard library only. render and export need rsvg-convert or Chrome.
 """
 
 import argparse
@@ -213,7 +214,7 @@ def check_document(svg: str, root: ET.Element, kind: str, report: Report) -> Non
 
 def check_main(root: ET.Element, report: Report) -> None:
     if not any("main" in (node.get("class") or "").split() for node in root):
-        report.warnings.append("no main box: make the subject of the page dark")
+        report.warnings.append("no main box: make the subject of the diagram dark")
 
 
 def check_geometry(root: ET.Element, report: Report) -> None:
@@ -385,49 +386,140 @@ def light_variant(svg: str) -> str:
     )
 
 
-def render(path: Path, out: Path) -> None:
-    svg = path.read_text(encoding="utf-8")
+def css_rules(css: str) -> dict[str, dict[str, str]]:
+    """Read the flat rules of the shared style, later rules win."""
+    rules: dict[str, dict[str, str]] = {}
+    for selectors, body in re.findall(r"([^{}]+)\{([^{}]*)\}", css):
+        pairs = (part.split(":", 1) for part in body.split(";") if ":" in part)
+        values = {key.strip(): value.strip() for key, value in pairs}
+        if font := re.match(r"([\d.]+px)\s+(.+)", values.pop("font", "")):
+            values |= {"font-size": font[1], "font-family": font[2]}
+        for selector in selectors.split(","):
+            rules.setdefault(selector.strip().lstrip("."), {}).update(values)
+    return rules
+
+
+def arrowhead(tip: tuple[float, float], before: tuple[float, float], width: float) -> str:
+    """Return the path of an arrowhead, the same shape as the shared markers."""
+    dx, dy = tip[0] - before[0], tip[1] - before[1]
+    length = (dx * dx + dy * dy) ** 0.5 or 1
+    ux, uy, size = dx / length, dy / length, 0.7 * width
+    points = [((x - 9) * size, (y - 5) * size) for x, y in ((0, 1), (10, 5), (0, 9))]
+    turned = [(tip[0] + x * ux - y * uy, tip[1] + x * uy + y * ux) for x, y in points]
+    return "M" + " L".join(f"{x:.2f} {y:.2f}" for x, y in turned) + " z"
+
+
+def plain(svg: str, mode: str, font: str, transparent: bool) -> str:
+    """Replace what Office can't read: classes, filters, markers and special fonts."""
+    ET.register_namespace("", SVG[1:-1])
+    root = ET.fromstring(dark_variant(svg) if mode == "dark" else light_variant(svg))
+    style, defs = root.find(SVG + "style"), root.find(SVG + "defs")
+    if style is None or defs is None:
+        sys.exit("no shared style: run style first")
+    rules = css_rules(style.text or "")
+    root.remove(style)
+    for node in [n for n in defs if n.tag in (SVG + "filter", SVG + "marker")]:
+        defs.remove(node)
+
+    for node in root.iter():
+        classes = node.attrib.pop("class", "").split()
+        node.attrib.pop("filter", None)
+        found = dict(rules.get("text", {})) if node.tag == SVG + "text" else {}
+        for name, values in rules.items():  # the order of the rules decides
+            if name in classes:
+                found.update(values)
+        if "font-family" in found:
+            found["font-family"] = "Courier New" if "code" in classes else font
+        node.attrib.update(found)
+        if transparent and "bg" in classes:
+            node.set("fill", "none")
+            node.set("stroke", "none")
+
+    for parent in list(root.iter()):
+        for node in list(parent):
+            ends = {end: node.attrib.pop(f"marker-{end}", None) for end in ("start", "end")}
+            segs = segments(node.get("d", "")) if any(ends.values()) else None
+            if not segs:
+                continue
+            width = float(node.get("stroke-width", "1").removesuffix("px"))
+            for end, marker in ends.items():
+                if not marker:
+                    continue
+                x1, y1, x2, y2 = segs[-1] if end == "end" else segs[0]
+                tip, before = ((x2, y2), (x1, y1)) if end == "end" else ((x1, y1), (x2, y2))
+                fill = rules[marker.removeprefix("url(#").removesuffix(")")]["fill"]
+                shape = ET.Element(
+                    SVG + "path", {"d": arrowhead(tip, before, width), "fill": fill}
+                )
+                shape.tail = node.tail
+                parent.insert(list(parent).index(node) + 1, shape)
+    return ET.tostring(root, encoding="unicode") + "\n"
+
+
+def export(path: Path, out: Path, mode: str, font: str, transparent: bool, scale: float) -> None:
+    out.mkdir(parents=True, exist_ok=True)
+    text = plain(path.read_text(encoding="utf-8"), mode, font, transparent)
+    target = out / f"{path.stem}-{mode}.svg"
+    if target.resolve() == path.resolve():
+        sys.exit(f"{path}: the export would overwrite its source")
+    target.write_text(text, encoding="utf-8")
+    print(target.resolve())
+    write_png(text, target.with_suffix(".png").resolve(), scale)
+
+
+def write_png(svg: str, target: Path, scale: float) -> None:
     root = ET.fromstring(svg)
     size = f"{root.get('width')},{root.get('height')}"
-    out.mkdir(parents=True, exist_ok=True)
     chrome = next((found for name in CHROME if (found := shutil.which(name))), None)
     rsvg = shutil.which("rsvg-convert")
     if not (rsvg or chrome):
-        sys.exit("render needs rsvg-convert (brew install librsvg) or Chrome")
+        sys.exit("a PNG needs rsvg-convert (brew install librsvg) or Chrome")
+    with tempfile.TemporaryDirectory() as folder:
+        source = Path(folder) / "diagram.svg"
+        source.write_text(svg, encoding="utf-8")
+        command = (
+            [rsvg, "--zoom", f"{scale:g}", "-o", str(target), str(source)]
+            if rsvg
+            else [
+                str(chrome),
+                "--headless",
+                "--disable-gpu",
+                "--hide-scrollbars",
+                "--default-background-color=00000000",
+                f"--force-device-scale-factor={scale:g}",
+                f"--user-data-dir={folder}/profile",
+                f"--window-size={size}",
+                f"--screenshot={target}",
+                source.as_uri(),
+            ]
+        )
+        subprocess.run(command, check=True, capture_output=True, timeout=60)
+    print(target)
+
+
+def render(path: Path, out: Path) -> None:
+    svg = path.read_text(encoding="utf-8")
+    out.mkdir(parents=True, exist_ok=True)
     for mode, text in (("light", light_variant(svg)), ("dark", dark_variant(svg))):
-        target = (out / f"{path.stem}-{mode}.png").resolve()
-        with tempfile.TemporaryDirectory() as folder:
-            source = Path(folder) / "diagram.svg"
-            source.write_text(text, encoding="utf-8")
-            command = (
-                [rsvg, "--zoom", "2", "-o", str(target), str(source)]
-                if rsvg
-                else [
-                    str(chrome),
-                    "--headless",
-                    "--disable-gpu",
-                    "--hide-scrollbars",
-                    "--force-device-scale-factor=2",
-                    f"--user-data-dir={folder}/profile",
-                    f"--window-size={size}",
-                    f"--screenshot={target}",
-                    source.as_uri(),
-                ]
-            )
-            subprocess.run(command, check=True, capture_output=True, timeout=60)
-        print(target)
+        write_png(text, (out / f"{path.stem}-{mode}.png").resolve(), 2)
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     commands = parser.add_subparsers(dest="command", required=True)
-    for name in ("style", "check", "render"):
+    for name in ("style", "check", "render", "export"):
         sub = commands.add_parser(name)
         sub.add_argument("files", nargs="+", type=Path)
         if name == "check":
             sub.add_argument("--docs", type=Path, help="also require a page that embeds it")
         if name == "render":
             sub.add_argument("--out", type=Path, default=Path(tempfile.gettempdir()))
+        if name == "export":
+            sub.add_argument("--out", type=Path, default=Path())
+            sub.add_argument("--mode", choices=("light", "dark"), default="light")
+            sub.add_argument("--font", default="Arial")
+            sub.add_argument("--transparent", action="store_true", help="no background card")
+            sub.add_argument("--scale", type=float, default=3, help="size factor of the PNG")
     args = parser.parse_args()
 
     failed = False
@@ -437,6 +529,8 @@ def main() -> int:
             print(f"{path}: {kind_of(path.read_text(encoding='utf-8'))} style")
         elif args.command == "render":
             render(path, args.out)
+        elif args.command == "export":
+            export(path, args.out, args.mode, args.font, args.transparent, args.scale)
         else:
             report = check(path, args.docs)
             failed = failed or bool(report.errors)
