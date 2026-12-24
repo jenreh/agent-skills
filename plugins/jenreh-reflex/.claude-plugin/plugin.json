@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "jenreh-reflex",
-  "description": "reflex.dev / AppKit web skills: appkit-copilotkit, appkit-mantine-reference, appkit-user, reflex-docs, reflex-state-and-architecture, reflex-testing-state.",
-  "version": "0.5.0",
+  "description": "reflex.dev / AppKit web skills: appkit-a2ui, appkit-copilotkit, appkit-mantine-reference, appkit-user, reflex-docs, reflex-state-and-architecture, reflex-testing-state.",
+  "version": "0.6.0",
   "author": { "name": "Jens Rehpöhler" },
   "homepage": "https://github.com/jenreh/agent-skills",
   "repository": "https://github.com/jenreh/agent-skills",
@@ -10,25 +10,11 @@
   "keywords": ["agent-skills", "claude-code", "reflex", "python", "frontend", "copilotkit"],
   "dependencies": [{ "name": "jenreh-core" }, { "name": "jenreh-python" }],
   "extensions": {
-    "com.jenreh.registry": {
-      "registryId": "jenreh:jenreh-reflex",
-      "kind": "local",
-      "upstreamMarketplace": "jenreh/agent-skills",
-      "upstreamCommit": "6107bdc82a61cd4d88a432748cdc9e31914665c1",
-      "upstreamLicense": "MIT",
-      "sourceDigest": "9f7834033deb1d34cffdb1c17b58797fb3f986363c04024cf9e8591f9fa5e75e",
-      "riskTier": "standard",
-      "dataClassification": "internal",
-      "supportedChannels": [
-        "beta",
-        "stable"
-      ]
-    },
     "com.openai": {
       "interface": {
         "displayName": "jenreh Reflex",
         "shortDescription": "Build reflex.dev apps with AppKit and Mantine",
-        "longDescription": "reflex.dev / AppKit web skills: appkit-copilotkit, appkit-mantine-reference, appkit-user, reflex-docs, reflex-state-and-architecture, reflex-testing-state.",
+        "longDescription": "reflex.dev / AppKit web skills: appkit-a2ui, appkit-copilotkit, appkit-mantine-reference, appkit-user, reflex-docs, reflex-state-and-architecture, reflex-testing-state.",
         "developerName": "Jens Rehpöhler",
         "category": "Coding",
         "websiteURL": "https://github.com/jenreh/agent-skills",

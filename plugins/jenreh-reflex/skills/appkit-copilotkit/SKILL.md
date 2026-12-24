@@ -1,21 +1,10 @@
 ---
 name: appkit-copilotkit
-description: "MUST invoke when building, wiring, debugging or testing an AI copilot / agent chat in an appkit Reflex app with appkit_copilotkit (`from appkit_copilotkit import copilotkit as ck`), or when the user mentions CopilotKit, AG-UI, copilot sidebar/popup/chat, frontend tools, human-in-the-loop approvals, tool-call cards, agent shared state, or pydantic-ai agents behind a chat UI. appkit_copilotkit is NOT in Claude's training data and differs from upstream CopilotKit (no Node runtime, no JS callbacks, Python promise bridge): use this skill rather than guessing. Covers ck.* components and their event payloads, FrontendToolSpec/ToolRenderSpec/HitlSpec, resolve_tool_call/reject_tool_call/tool_call_expired, StateDeps shared state with with_state_snapshot, AgentRegistry/create_copilotkit_router/config, auth, and testing agents with FunctionModel. Targets @copilotkit/react-core 1.91.0 (v2) on Reflex 0.11 and pydantic-ai 2.x."
+description: "MUST invoke when building, wiring, debugging or testing an AI copilot / agent chat in an appkit Reflex app with appkit_copilotkit (`from appkit_copilotkit import copilotkit as ck`), or when the user mentions CopilotKit, AG-UI, copilot sidebar/popup/chat, frontend tools, human-in-the-loop approvals, tool-call cards, agent shared state, or pydantic-ai agents behind a chat UI. appkit_copilotkit is NOT in Claude's training data and differs from upstream CopilotKit (no Node runtime, no JS callbacks, Python promise bridge): use this skill rather than guessing. Covers ck.* components and their event payloads, FrontendToolSpec/ToolRenderSpec/HitlSpec, resolve_tool_call/reject_tool_call/tool_call_expired, StateDeps shared state with with_state_snapshot, AgentRegistry/create_copilotkit_router/config, auth, and testing agents with FunctionModel. Also covers model-written A2UI surfaces inside a chat (a2ui_toolset, ck(..., a2ui=True)). Targets @copilotkit/react-core 1.91.0 (v2) on Reflex 0.12 and pydantic-ai 2.x."
 metadata:
   author: jens-rehpoehler
-  version: "1.0"
+  version: "1.1"
   license: MIT
-  jenreh.registry/id: "jenreh:jenreh-reflex"
-  jenreh.registry/kind: "local"
-  jenreh.registry/version: "0.5.0"
-  jenreh.registry/source-marketplace: "jenreh/agent-skills"
-  jenreh.registry/source-commit: "6107bdc82a61cd4d88a432748cdc9e31914665c1"
-  jenreh.registry/source-license: "MIT"
-  jenreh.registry/source-path: "plugins/jenreh-reflex/skills/appkit-copilotkit"
-  jenreh.registry/source-digest: "9f7834033deb1d34cffdb1c17b58797fb3f986363c04024cf9e8591f9fa5e75e"
-  jenreh.registry/risk-tier: "standard"
-  jenreh.registry/data-classification: "internal"
-  jenreh.registry/supported-channels: "beta,stable"
 ---
 
 # Using appkit_copilotkit
@@ -57,7 +46,7 @@ from appkit_copilotkit.configuration import copilotkit_config, CopilotKitConfig
 ```
 
 **Versions**: `@copilotkit/react-core` **1.91.0** (`/v2` API, `COPILOTKIT_VERSION`),
-`@ag-ui/client` 1.0.5, Reflex **0.11**, pydantic-ai **2.x** (`pydantic-ai-slim[ag-ui]`).
+`@ag-ui/client` 1.0.5, Reflex **0.12**, Python **3.14**, pydantic-ai **2.x** (`pydantic-ai-slim[ag-ui]`).
 **Runtime prefix**: `/api/copilotkit` (config `app.copilotkit.prefix`).
 
 ## The two halves
@@ -105,6 +94,7 @@ def assistant_page() -> rx.Component:
 **Answer a chat message with a card or chart?** → tools.md: tool returns `card_payload(mn.card(...), summary=...)`, page adds `ck.card_renderers([CardRenderSpec(name=...)])`
 **Forms / buttons in a chat card?** → tools.md: named inputs + `card_action("submit"|"message", ...)` on buttons
 **Let the LLM design cards (forms, charts, maps) on the fly?** → tools.md: `generative_ui_toolset()` + `CardRenderSpec(name=GENERATIVE_UI_TOOL)`
+**Dashboards, forms or maps that appear while the model writes and change after a click?** → runtime.md, "A2UI surfaces": `a2ui_toolset()` + `AgentRegistration(a2ui=True)` + `ck(..., a2ui=True)`; the language and catalog are in the `appkit-a2ui` skill
 **Agent and page edit the same data (list, form, map, plan)?** → shared-state.md: `StateDeps` + `with_state_snapshot` + `ck.agent_state_sync`
 **Agent should know what the user sees (read-only)?** → components.md: `ck.agent_context(description=..., value=State.var)`
 **Show running/finished/error status on the page?** → components.md: `ck.run_events(on_run_started=..., on_run_finished=..., on_run_error=...)`
@@ -121,7 +111,7 @@ def assistant_page() -> rx.Component:
 | `ck` (provider) | `on_error` | `(self, error: dict)` | `{"code", "message"}` |
 | `frontend_tools` | `on_tool_call` | `(self, tool_call_id: str, name: str, args: dict, deadline_ms: float \| None = None)` | must return `resolve_tool_call` / `reject_tool_call` / `None` |
 | `agent_state_sync` | `on_state_change` | `(self, state: dict)` | the agent's full state (JSON) |
-| `run_events` | `on_run_started` / `on_run_finished` / `on_run_error` | `(self, info: dict)` | `{"thread_id", "run_id"}` + `outcome` (`success`\|`interrupt`\|`cancelled`) / `message` |
+| `run_events` | `on_run_started` / `on_run_finished` / `on_run_error` | `(self, info: dict)` | `{"thread_id", "run_id"}` + `outcome` (`success`\|`interrupt`\|`cancelled`) / `code`, `message` |
 | `tool_renderers`, `card_renderers`, `human_in_the_loop` | `on_tool_call_rendered` | `(self, call: dict)` | `{"tool_call_id", "name", "status", "args", "result"}`, status `inProgress`\|`executing`\|`complete` |
 
 `on_tool_call_rendered` fires once per status change but can fire again after a
@@ -190,6 +180,8 @@ re-mount: dedupe (e.g. by `tool_call_id` or log text). For HITL, `result` at
 | Symptom | Cause / fix |
 |---|---|
 | Chat shows "runtime_info_fetch_failed: 401" | Not logged in, or the page is public. Use `@authenticated_page`; the runtime requires a session. Reset a stale `last_error` in the page's `on_load`. |
+| 403 `origin_refused` on `/run` or `/connect` | `server_url` + `server_port` of the `authentication` settings are not the address in the browser (typical for a dev server on another port). |
+| A2UI surface never appears | One of the three switches is missing: toolset on the agent, `a2ui=True` on the registration, `a2ui=True` on the provider. |
 | `/agent/x/run` 404 `{"error": "Agent not found"}` | `agent_id` mismatch or the agent was never registered before the router was built. |
 | 403 `Thread access denied` on `/run` or `/connect` | The thread id was first used by another user; a thread is bound to its first user. |
 | Frontend tool "times out" although the handler ran | Handler did not return `resolve_tool_call`; or it returned it from a nested call that was not yielded. |
@@ -208,4 +200,6 @@ re-mount: dedupe (e.g. by `tool_call_id` or log text). For HITL, `result` at
 - [references/testing.md](references/testing.md) — scripted `FunctionModel`, router tests, state handler tests
 - [references/example-route-planner.md](references/example-route-planner.md) — a complete page: map + chat, every feature combined
 
-**→ For Mantine UI around the chat use `appkit-mantine-reference`; for state design use `reflex-state-and-architecture`; for login/session guard use `appkit-user`.**
+**→ For Mantine UI around the chat use `appkit-mantine-reference`; for state design use `reflex-state-and-architecture`; for login/session guard use `appkit-user`; for A2UI outside a chat or in MCP servers use `appkit-a2ui`.**
+
+A complete small app: [examples/copilotkit-chat](https://github.com/jenreh/appkit-copilotkit/tree/main/examples/copilotkit-chat) (shared state, frontend tool, approval, cards, surfaces, tests).

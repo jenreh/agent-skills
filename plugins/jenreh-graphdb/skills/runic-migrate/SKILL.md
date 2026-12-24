@@ -2,28 +2,18 @@
 name: runic-migrate
 description: |
   Expert guide for runic — an Alembic-style graph schema migration tool that
-  supports FalkorDB, Memgraph, Neo4j, ArcadeDB, and Apache AGE. Use whenever
+  supports FalkorDB, Memgraph, Neo4j, ArcadeDB, Apache AGE, Amazon
+  Neptune, and RelateDB. Use whenever
   the user works with runic: CLI commands, migration file anatomy, op.* API,
   env.py config, autogenerate, branching/merge, or testing. Invoke for any
   versions/*.py file, `runic` CLI question, or graph schema change task.
-metadata:
-  jenreh.registry/id: "jenreh:jenreh-graphdb"
-  jenreh.registry/kind: "local"
-  jenreh.registry/version: "0.1.0"
-  jenreh.registry/source-marketplace: "jenreh/agent-skills"
-  jenreh.registry/source-commit: "43748cbfd1e10079f1c194be5f68b1de59dc359b"
-  jenreh.registry/source-license: "MIT"
-  jenreh.registry/source-path: "plugins/jenreh-graphdb/skills/runic-migrate"
-  jenreh.registry/source-digest: "d8c13373ec31456074d4d923e3de2b9f7b14af0d22ba45ec0edeeaebdaa75660"
-  jenreh.registry/risk-tier: "standard"
-  jenreh.registry/data-classification: "internal"
-  jenreh.registry/supported-channels: "beta,stable"
 ---
 
 # Runic — Graph Schema Migration Tool
 
 Runic is an Alembic-style migration framework for graph databases (FalkorDB,
-Memgraph, Neo4j, ArcadeDB, Apache AGE). It tracks schema versions in a version
+Memgraph, Neo4j, ArcadeDB, Apache AGE, Amazon Neptune, RelateDB). It tracks schema
+versions in a version
 node inside each graph and drives upgrades/downgrades via Python scripts stored
 in `versions/`.
 

@@ -3,17 +3,6 @@ name: doc-coauthoring
 description: Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc works for readers. Trigger when user mentions writing docs, creating proposals, drafting specs, or similar documentation tasks.
 metadata:
   short-description: "Co-author proposals, specs, and docs in three guided stages."
-  jenreh.registry/id: "jenreh:jenreh-core"
-  jenreh.registry/kind: "local"
-  jenreh.registry/version: "0.6.0"
-  jenreh.registry/source-marketplace: "jenreh/agent-skills"
-  jenreh.registry/source-commit: "eb24764cea7639b9015655a8da5b0f46f5840c75"
-  jenreh.registry/source-license: "MIT"
-  jenreh.registry/source-path: "plugins/jenreh-core/skills/doc-coauthoring"
-  jenreh.registry/source-digest: "572f086fb2b9aecf7b94a29a0fa344a798b5e7e16b6619a33bf93c9556edca2f"
-  jenreh.registry/risk-tier: "standard"
-  jenreh.registry/data-classification: "internal"
-  jenreh.registry/supported-channels: "beta,stable"
 argument-hint: "[document type or topic]"
 ---
 

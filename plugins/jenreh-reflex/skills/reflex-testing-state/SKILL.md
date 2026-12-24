@@ -6,18 +6,6 @@ description: >
   write, scaffold, or review tests for a Reflex State class. Do NOT use for Playwright
   integration tests or UI component rendering tests.
 argument-hint: "[state class or file]"
-metadata:
-  jenreh.registry/id: "jenreh:jenreh-reflex"
-  jenreh.registry/kind: "local"
-  jenreh.registry/version: "0.5.0"
-  jenreh.registry/source-marketplace: "jenreh/agent-skills"
-  jenreh.registry/source-commit: "6107bdc82a61cd4d88a432748cdc9e31914665c1"
-  jenreh.registry/source-license: "MIT"
-  jenreh.registry/source-path: "plugins/jenreh-reflex/skills/reflex-testing-state"
-  jenreh.registry/source-digest: "9f7834033deb1d34cffdb1c17b58797fb3f986363c04024cf9e8591f9fa5e75e"
-  jenreh.registry/risk-tier: "standard"
-  jenreh.registry/data-classification: "internal"
-  jenreh.registry/supported-channels: "beta,stable"
 ---
 
 # Testing Reflex State

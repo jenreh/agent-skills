@@ -1,33 +1,13 @@
-# Cross-agent skills wiring convention
+# Cross-agent skills convention
 
 This repo is the single source of truth for portable [agent skills](https://agentskills.io)
-shared across **Claude Code**, **Codex**, and **GitHub Copilot**. The same physical
-`SKILL.md` folder is discovered by all three agents — no duplication, no per-agent forks.
+shared across **Claude Code**, **Codex**, and **GitHub Copilot**. It is a plugin
+marketplace: each agent installs the plugins from the same `plugins/` folder, so there are
+no per-agent forks. The skills are not meant to be vendored or symlinked into projects.
 
-## The convention (decisions D3 + D4)
-
-- **Canonical files** live in `skills/<name>/SKILL.md` in this repo.
-- **Vendored** into a consuming project under `.agents/agent-skills/` via `git subtree`.
-- **Two symlinks** expose them to each agent from one copy:
-
-```
-.agents/agent-skills/   # git subtree of jenreh/agent-skills (the whole repo)
-.agents/skills          -> agent-skills/skills              # Codex + Copilot read here
-.claude/skills          -> ../.agents/agent-skills/skills   # Claude Code reads here
-```
-
-Both symlinks are **single-hop** and resolve directly to the real
-`.agents/agent-skills/skills` directory — there are no symlink chains, which keeps
-discovery reliable across agents and survives a fresh `git clone`.
-
-### Why a wrapper dir + symlinks?
-
-Skills live under `skills/` in this repo (leaving room for a top-level
-`.claude-plugin/` marketplace). `git subtree add --prefix <p>` maps the **whole repo**
-to `<p>`, so subtreeing straight into `.agents/skills` would nest skills at
-`.agents/skills/skills/<name>`. Vendoring into `.agents/agent-skills` and pointing
-`.agents/skills` at `agent-skills/skills` gives the flat `.agents/skills/<name>` layout
-every agent expects.
+- **Canonical files** live in `plugins/<plugin>/skills/<name>/SKILL.md`.
+- **Claude Code and GitHub Copilot** read `.claude-plugin/marketplace.json`.
+- **Codex** reads `.agents/plugins/marketplace.json`.
 
 ## Skill format: Claude Code first (D4)
 
@@ -58,25 +38,19 @@ they do not know.
   `references/`.
 - Optional `scripts/`, `references/`, `assets/`, `agents/` subfolders.
 
-`task validate` (`skill-dojo validate`) checks these rules.
-
 **Codex / ChatGPT metadata:** every skill carries an `agents/openai.yaml`. It is an extra
 file that Codex and the ChatGPT desktop app read and every other agent ignores, so
 `SKILL.md` stays identical. It sets the display name, a short description (64 characters
 or less), the icon (`./assets/jenreh.svg`, copied into the skill so the folder stays
 self-contained), and `policy.allow_implicit_invocation`. Codex ignores Claude's
 `disable-model-invocation`, so a manual-only skill must also set
-`allow_implicit_invocation: false`; the validator enforces that. A new skill gets a stub
-from `task build` (`skill-dojo build`); edit the generated text, then run
-`task lock:refresh`. Build never overwrites an `openai.yaml` it did not generate.
-
-`task validate` (`skill-dojo validate`) enforces these rules.
+`allow_implicit_invocation: false`; keep the two in sync by hand.
+For a new skill, copy the file from an existing one and edit the text.
 
 ## Plugin marketplace format (Claude Code + GitHub Copilot)
 
-The `plugins/` directory and root `.claude-plugin/marketplace.json` are a second,
-optional consumption path (see the [README](../README.md#plugin-marketplace)) for
-ad-hoc projects that want an installable plugin instead of vendoring the whole repo.
+The `plugins/` directory and root `.claude-plugin/marketplace.json` are how projects
+consume the skills (see the [README](../README.md#plugin-marketplace)).
 Despite the `.claude-plugin/` name, this layer is **not Claude-only**:
 
 - Both the GitHub Copilot CLI and VS Code's agent plugin loader check
@@ -121,9 +95,8 @@ plugins/jenreh-core/
 ```
 
 This is explicitly allowed: symlinks "MAY resolve to targets within the plugin root",
-and these relative links never leave it. `task build` (re)creates them
-(`layout.manifest_symlinks` and `mcp_symlink` in `registry/config.yaml`); nothing is ever
-duplicated.
+and these relative links never leave it. For a new plugin, create
+them with `ln -s`; nothing is ever duplicated.
 
 The two real files carry the spec metadata alongside the Claude fields, which do not
 collide:
@@ -139,24 +112,19 @@ top-level `dependencies` field, which is not part of the portable core. The spec
 an unknown top-level field as non-fatal — "a client reports and ignores that field" —
 so this costs a warning rather than rejection. Moving it under `extensions` would make
 the manifest schema-clean but would silently break Claude Code's dependency
-auto-install, which is the worse trade. `skill-dojo validate` reports it as a
-known, accepted warning.
+auto-install, which is the worse trade.
 
-Run `task validate` to check conformance;
-it mirrors both published schemas offline and also enforces that the spec paths and the
-Claude files really are the same inode, so they cannot drift apart.
+`task validate` runs `claude plugin validate`, which checks the marketplace and the plugin
+manifests against Claude Code's schema. It warns about `extensions`, which Claude Code
+ignores and Codex reads.
 
 ## Verifying discovery per agent
 
-After running `skill-dojo vendor` (see the README; or the Copier template's
-`include_skills` task):
+After adding the marketplace and installing a plugin (see the
+[README](../README.md#plugin-marketplace)):
 
-- **Claude Code** — open the project, run `/skills` (or ask "list your skills"). The
-  skills appear by name.
-- **Codex** — run Codex in the project dir; it scans `.agents/skills` and follows the
-  symlink. As a plugin marketplace: `codex plugin marketplace add jenreh/agent-skills`
-  reads `.agents/plugins/marketplace.json`; install from the ChatGPT desktop app.
-- **Copilot** — in VS Code agent mode run `/skills`, or `gh copilot`; it resolves
-  `.agents/skills`.
-
-Re-verify after a fresh `git clone` to confirm the symlinks survive checkout.
+- **Claude Code**: run `/skills`. The skills appear with their plugin prefix, for example
+  `jenreh-core:boost`.
+- **Codex**: run `codex plugin marketplace add jenreh/agent-skills`, then install from the
+  ChatGPT desktop app.
+- **Copilot**: in VS Code agent mode run `/skills`, or use the Copilot CLI.

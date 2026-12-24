@@ -9,20 +9,6 @@
   "license": "MIT",
   "keywords": ["agent-skills", "claude-code", "smart-home", "homekit", "hue", "sonos", "harmony"],
   "extensions": {
-    "com.jenreh.registry": {
-      "registryId": "jenreh:jenreh-tiberio",
-      "kind": "local",
-      "upstreamMarketplace": "jenreh/agent-skills",
-      "upstreamCommit": "eb24764cea7639b9015655a8da5b0f46f5840c75",
-      "upstreamLicense": "MIT",
-      "sourceDigest": "fee954476df209776da48977b2463515bba68c336c08220b27f6da583871817f",
-      "riskTier": "standard",
-      "dataClassification": "internal",
-      "supportedChannels": [
-        "beta",
-        "stable"
-      ]
-    },
     "com.openai": {
       "interface": {
         "displayName": "jenreh Tiberio",

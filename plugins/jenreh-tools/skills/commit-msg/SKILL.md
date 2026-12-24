@@ -4,18 +4,6 @@ description: Generate a conventional commit message from staged (or unstaged) ch
 disable-model-invocation: true
 allowed-tools: Bash(git status *) Bash(git diff *) Bash(git log *)
 argument-hint: "[scope, ticket, or intent]"
-metadata:
-  jenreh.registry/id: "jenreh:jenreh-tools"
-  jenreh.registry/kind: "local"
-  jenreh.registry/version: "0.2.0"
-  jenreh.registry/source-marketplace: "jenreh/agent-skills"
-  jenreh.registry/source-commit: "da6be7a816a54981a67640043310219e3297329b"
-  jenreh.registry/source-license: "MIT"
-  jenreh.registry/source-path: "plugins/jenreh-tools/skills/commit-msg"
-  jenreh.registry/source-digest: "9f6980a551bf9c27ea7a7b4b20faa39cb2f9aaafd6e5a877faea4f41e2c25d93"
-  jenreh.registry/risk-tier: "standard"
-  jenreh.registry/data-classification: "internal"
-  jenreh.registry/supported-channels: "beta,stable"
 ---
 
 # Commit Message

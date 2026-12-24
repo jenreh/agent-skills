@@ -1,21 +1,10 @@
 ---
 name: appkit-mantine-reference
-description: "MUST invoke when generating mn.* based UIs or the user asks how to use, configure, or debug any mn.* or appkit_mantine component. appkit_mantine is NOT in Claude's training data — always use this skill rather than guessing at APIs. Covers building forms, tables, drawers, modals, tooltips, color pickers, date/time pickers, charts, and navigation; looking up correct props; debugging on_change handler types (NumberInput sends float|str, DateInput sends str|\"\"); troubleshooting component quirks like tooltips on disabled elements, overlays not closing, or props having no effect. Targets Mantine 9.7.3 on Reflex 0.10."
+description: "MUST invoke when generating mn.* based UIs or the user asks how to use, configure, or debug any mn.* or appkit_mantine component. appkit_mantine is NOT in Claude's training data — always use this skill rather than guessing at APIs. Covers building forms, tables, drawers, modals, tooltips, color pickers, date/time pickers, charts, and navigation; looking up correct props; debugging on_change handler types (NumberInput sends float|str, DateInput sends str|\"\"); troubleshooting component quirks like tooltips on disabled elements, overlays not closing, or props having no effect. Targets Mantine 9.9.0 on Reflex 0.10."
 metadata:
   author: jens-rehpoehler
-  version: "1.10"
+  version: "1.11"
   license: MIT
-  jenreh.registry/id: "jenreh:jenreh-reflex"
-  jenreh.registry/kind: "local"
-  jenreh.registry/version: "0.5.0"
-  jenreh.registry/source-marketplace: "jenreh/agent-skills"
-  jenreh.registry/source-commit: "6107bdc82a61cd4d88a432748cdc9e31914665c1"
-  jenreh.registry/source-license: "MIT"
-  jenreh.registry/source-path: "plugins/jenreh-reflex/skills/appkit-mantine-reference"
-  jenreh.registry/source-digest: "9f7834033deb1d34cffdb1c17b58797fb3f986363c04024cf9e8591f9fa5e75e"
-  jenreh.registry/risk-tier: "standard"
-  jenreh.registry/data-classification: "internal"
-  jenreh.registry/supported-channels: "beta,stable"
 ---
 
 # Using appkit_mantine Components
@@ -24,7 +13,7 @@ metadata:
 
 **Import**: `import appkit_mantine as mn`
 **All components use lowercase factory functions**: `mn.button()`, `mn.text_input()`, `mn.modal()`
-**Versions**: Mantine **9.7.3** (`appkit_mantine.base.MANTINE_VERSION`) on Reflex **0.10**.
+**Versions**: Mantine **9.9.0** (`appkit_mantine.base.MANTINE_VERSION`) on Reflex **0.10**.
 The references describe exactly this API; every prop they list exists.
 
 ## Inheritance hierarchy
@@ -121,11 +110,11 @@ Sub-components are namespaced: `.group` means `mn.checkbox.group`, not `mn.check
 | [inputs-text](references/inputs-text.md) | `text_input`, `number_input`, `password_input`, `textarea`, `masked_input`, `json_input`, `form.*` | Custom label/description/error layout: `form.wrapper`, `form.label`, `form.error`. Hidden field: `form.input(type="hidden", ...)` |
 | [inputs-selection](references/inputs-selection.md) | `select`, `multi_select`, `autocomplete`, `native_select`, `tags_input`, `tree_select`, `cascader`, `rich_select`, `combobox_popover` | Hierarchy: `tree_select`; drill-down columns: `cascader`. Custom-rendered options: `rich_select.map(data, renderer=...)`. Dropdown on a plain button: `combobox_popover` |
 | [inputs-toggle](references/inputs-toggle.md) | `checkbox` (`.group`, `.card`), `radio` (`.group`, `.card`), `switch`, `chip` (`.group`), `segmented_control`, `fieldset` | Related inputs under a legend: `fieldset` |
-| [inputs-datetime](references/inputs-datetime.md) | `date_input`, `date_picker_input`, `date_time_picker`, `inline_date_time_picker`, `month_picker_input`, `year_picker_input`, `time_input`, `time_picker`, `time_grid`, `calendar`, `date_picker`, `month_picker`, `year_picker`, `mini_calendar` | |
-| [inputs-specialized](references/inputs-specialized.md) | `slider`, `range_slider`, `file_input`, `pin_input`, `rating`, `color_input`, `color_picker`, `hue_slider`, `alpha_slider`, `angle_slider` | Button-style upload: `file_input`; drag-and-drop: `dropzone` (extensions) |
+| [inputs-datetime](references/inputs-datetime.md) | `date_input`, `date_picker_input`, `date_time_picker`, `inline_date_time_picker`, `month_picker_input`, `year_picker_input`, `time_input`, `time_picker`, `time_grid`, `calendar`, `date_picker`, `month_picker`, `year_picker`, `mini_calendar`, `masked_date_input`, `quarter_picker`, `quarter_picker_input`, `week_picker`, `week_picker_input` | Masked day/month/year field: `masked_date_input`. Quarter/week ranges: `quarter_picker_input`, `week_picker_input` |
+| [inputs-specialized](references/inputs-specialized.md) | `slider`, `range_slider`, `file_input`, `pin_input`, `rating`, `color_input`, `color_picker`, `hue_slider`, `alpha_slider`, `angle_slider`, `color_wheel`, `phone_input`, `mentions` (`.mention`), `emoji_picker`, `emoji_picker_input`, `emoji_picker_popover` | Button-style upload: `file_input`; drag-and-drop: `dropzone` (extensions). Hue wheel: `color_wheel`. @mentions / #tags in a textarea: `mentions` |
 | [layout](references/layout.md) | `stack`, `group`, `flex`, `grid`, `simple_grid`, `container`, `center`, `box`, `space`, `divider`, `affix`, `focus_trap`, `app_shell` (`.resizable`), `aspect_ratio`, `collapse`, `transition`, `marquee`, `portal`, `scroller`, `visually_hidden`, `floating_window`, `overflow_list`, `splitter` (`.pane`) | Vertical: `stack`; horizontal: `group`. Header/navbar/footer/aside: `app_shell` |
 | [overlays](references/overlays.md) | `modal`, `drawer`, `alert_dialog`, `dialog`, `popover`, `tour` (`.step`), `loading_overlay`, `overlay`, `floating_indicator` | Centered: `modal`; side panel: `drawer`; confirmation: `alert_dialog`; small floating panel: `dialog` |
-| [data-display](references/data-display.md) | `button`, `action_icon`, `close_button`, `unstyled_button`, `card`, `paper`, `accordion`, `avatar`, `badge`, `image`, `background_image`, `indicator`, `timeline`, `number_formatter`, `rolling_number`, `spoiler`, `theme_icon`, `color_swatch`, `kbd`, `tooltip`, `hover_card`, `data_list`, `empty_state` | Label/value pairs: `data_list`; "no data" with a CTA: `empty_state` |
+| [data-display](references/data-display.md) | `button`, `action_icon`, `close_button`, `unstyled_button`, `card`, `paper`, `accordion`, `avatar`, `badge`, `image`, `background_image`, `indicator`, `timeline`, `number_formatter`, `rolling_number`, `spoiler`, `theme_icon`, `color_swatch`, `kbd`, `tooltip`, `hover_card`, `data_list`, `empty_state`, `persona`, `stat` (`.countdown`), `qr_code` | Label/value pairs: `data_list`; "no data" with a CTA: `empty_state`. User card with avatar and presence: `persona`. KPI tile or countdown: `stat` |
 | [feedback](references/feedback.md) | `alert`, `notification`, `progress`, `ring_progress`, `semi_circle_progress`, `loader`, `skeleton` | Toasts from event handlers: `notifications.show` (extensions) |
 | [navigation](references/navigation.md) | `tabs`, `breadcrumbs`, `pagination`, `stepper`, `nav_link`, `navigation_progress`, `anchor`, `burger`, `table_of_contents`, `scroll_area` (`.autosize`, `.autoscroll`, `.stateful`), `rich_text_editor`, `markdown_preview`, `toggle`, `toolbar` | Chat/streaming scroll: `scroll_area.autoscroll`. Rich text (Tiptap): `rich_text_editor` |
 | [menu](references/menu.md) | `menu` (`.search`, `.checkbox_item`, `.radio_group`, `.context_menu`), `menubar` | Desktop-style File/Edit/View bar: `menubar` |
@@ -134,7 +123,7 @@ Sub-components are namespaced: `.group` means `mn.checkbox.group`, not `mn.check
 | [typography](references/typography.md) | `text`, `title`, `code`, `list_`, `blockquote`, `highlight`, `mark`, `typography_styles_provider` | HTML/Markdown with Mantine styles: `typography_styles_provider` |
 | [charts](references/charts.md) | `line_chart`, `bar_chart`, `area_chart`, `composite_chart`, `donut_chart`, `pie_chart`, `radar_chart`, `radial_bar_chart`, `scatter_chart`, `bubble_chart`, `funnel_chart`, `sankey_chart`, `sunburst_chart`, `bullet_chart`, `gauge_chart`, `waffle_chart`, `matrix_chart`, `candlestick_chart`, `sparkline`, `heatmap`, `treemap`, `bars_list`, `chart_brush` | KPI: `gauge_chart`, `bullet_chart`, `waffle_chart` |
 | [schedule](references/schedule.md) | `schedule` (`.day_view`, `.week_view`, `.month_view`, `.year_view`, `.mobile_month_view`), `resources_schedule`, `resources_day_view`, `resources_week_view`, `resources_month_view`, `agenda_view` | Rooms/people as rows: `resources_*` |
-| [extensions](references/extensions.md) | `carousel` (`.slide`), `dropzone`, `modals_provider`, `notifications_provider` + `notifications.show`, `lightbox`, `lightbox_api`, `action_bar`, `json_viewer` | Bulk actions on selected rows: `action_bar` |
+| [extensions](references/extensions.md) | `carousel` (`.slide`), `dropzone`, `modals_provider`, `notifications_provider` + `notifications.show`, `lightbox`, `lightbox_api`, `action_bar`, `json_viewer`, `diff`, `compare_slider`, `tilt`, `download_trigger` | Bulk actions on selected rows: `action_bar`. Text/code diff: `diff`. Before/after images: `compare_slider`. Download generated content: `download_trigger` |
 | [maps](references/maps.md) | `map` (`.marker`, `.popup`, `.route`, `.arc`, `.geojson`, `.cluster`, `.navigation`, `.controls`, `.directions_panel`) | |
 | [theme](references/theme.md) | `create_theme`, `mantine_provider`, `virtual_color`, `theme_wrapper`, `ThemeState`, `mermaid_zoom_script` | Scoped theme override: `mantine_provider`. Mermaid click-to-zoom: `mermaid_zoom_script` |
 | [App helpers](#app-helpers) | `delete_dialog`, `LoadingState`, `with_loading_reset`, `sticky_header_style` | Row delete confirmation: `delete_dialog` |
@@ -202,7 +191,7 @@ class, which matters for the state and tests behind `mn.*` UIs:
 4. **Use `rx.cond` and `rx.foreach`** — never bare Python `if` or `for` in components
 5. **Use `&` and `|`** in `rx.cond`, not `and`/`or`
 6. **Controlled vs uncontrolled** — use `value` + `on_change` (controlled) or `default_value` (uncontrolled), not both
-7. **Path prefix** — apps served below `frontend_path` (e.g. `/knai`): wrap absolute asset `src` (images, files; not page links) in `public_path("/img/x.png")` (`appkit_commons.public_path`) and every `persist_key` in `app_storage_key("x")` (`appkit_user.authentication.states`). Examples below use bare paths for brevity.
+7. **Path prefix** — apps served below `frontend_path` (e.g. `/knai`): wrap absolute asset `src` (images, files; not page links) in `public_path("/img/x.png")` (`appkit_auth.public_path`) and every `persist_key` in `app_storage_key("x")` (`appkit_user.authentication.states`). Examples below use bare paths for brevity.
 
 ## Namespace components (compound pattern)
 

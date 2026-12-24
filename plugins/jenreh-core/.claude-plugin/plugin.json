@@ -9,20 +9,6 @@
   "license": "MIT",
   "keywords": ["agent-skills", "claude-code", "writing", "research", "skills"],
   "extensions": {
-    "com.jenreh.registry": {
-      "registryId": "jenreh:jenreh-core",
-      "kind": "local",
-      "upstreamMarketplace": "jenreh/agent-skills",
-      "upstreamCommit": "eb24764cea7639b9015655a8da5b0f46f5840c75",
-      "upstreamLicense": "MIT",
-      "sourceDigest": "572f086fb2b9aecf7b94a29a0fa344a798b5e7e16b6619a33bf93c9556edca2f",
-      "riskTier": "standard",
-      "dataClassification": "internal",
-      "supportedChannels": [
-        "beta",
-        "stable"
-      ]
-    },
     "com.openai": {
       "interface": {
         "displayName": "jenreh Core",

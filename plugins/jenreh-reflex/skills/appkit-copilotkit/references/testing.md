@@ -219,14 +219,14 @@ def test_clear_after_approval(client):
 
 ### External services in tools
 
-Patch a client factory, not `httpx` globally (the `TestClient` uses httpx too):
+Patch a client factory, not `httpx2` globally (the `TestClient` uses httpx2 too):
 
 ```python
-# module: def routing_client() -> httpx.AsyncClient: return httpx.AsyncClient(timeout=8)
+# module: def routing_client() -> httpx2.AsyncClient: return httpx2.AsyncClient(timeout=8)
 monkeypatch.setattr(
     route_planner,
     "routing_client",
-    lambda: httpx.AsyncClient(transport=httpx.MockTransport(handler)),
+    lambda: httpx2.AsyncClient(transport=httpx2.MockTransport(handler)),
 )
 ```
 
@@ -244,7 +244,7 @@ assert await plan_route(ctx, ["kiel"]) == "A route needs a start and a destinati
 Router tests that run on a `TestClient` drive the app in their own event loop, so
 give the store a file-backed SQLite database with `NullPool` (a fresh connection per
 session) instead of the shared in-memory `async_engine` fixture. The repo's helper is
-`components/appkit-copilotkit/tests/_sql_store_support.py`:
+`components/appkit-copilotkit/tests/_sql_store_support.py` in the appkit-copilotkit repository:
 
 ```python
 from _sql_store_support import make_sql_store

@@ -19,6 +19,14 @@ All notable changes to this repo are documented here. Format loosely follows
 
 ### Removed
 
+- skill-dojo, which is deprecated: `registry/`, the provenance metadata in `SKILL.md` and
+  `plugin.json`, both GitHub workflows, and the `build`, `build:check` and `lock:refresh`
+  tasks. `task validate` now runs `claude plugin validate`.
+- **Breaking:** the vendoring path. The repo is now only a plugin marketplace: the flat
+  `skills/` symlink folder and the `git subtree` instructions are
+  gone. Projects that vendored the repo should delete `.agents/agent-skills` and the
+  `.agents/skills` and `.claude/skills` links, then install the plugins. Their skill links
+  break on the next `git subtree pull` otherwise.
 - The `atlassian` plugin and the `campaign-strategist` skill (with its license), from both
   marketplaces, the plugin manifests and the flat `skills/` view.
 - `jenreh-core` 0.6.0: the `context7` server. `jenreh-python` provides it now, so install
@@ -26,7 +34,28 @@ All notable changes to this repo are documented here. Format loosely follows
 
 ### Changed
 
-- `mermaid-skill` sends diagrams in project documentation to `docs-diagrams`.
+- `jenreh-tools` 0.3.0: `docs-diagrams` is now `svg-diagrams` 2.0, a skill of its own that
+  draws diagrams for any target, not only for project documentation. The new `export`
+  command writes a plain SVG and a PNG for Word and PowerPoint, and `references/office.md`
+  covers sizes and options. The rules for project docs moved to `references/docs.md`.
+- `jenreh-python` 0.7.2: `python-documentation` refers to `svg-diagrams` and lists the
+  pypress menus. This repo is now the only home of `python-architecture` and
+  `python-documentation`.
+- `python-documentation` and `mermaid-skill` send diagrams in project documentation to
+  `docs-diagrams` (now `svg-diagrams`) instead of Mermaid.
+- `jenreh-reflex` 0.6.0: new `appkit-a2ui` 1.0 skill (A2UI surfaces, the Express language,
+  streaming, FastMCP helpers). `appkit-copilotkit` 1.1 covers A2UI surfaces in a chat.
+  `appkit-mantine-reference` takes `public_path` from `appkit_auth`.
+- `jenreh-python` 0.7.1: `appkit-commons` documents the `listen_host` database key.
+- `jenreh-graphdb` 0.1.1: `runic-ogm` and `runic-migrate` match the runic repo again. They
+  cover Amazon Neptune and RelateDB, and `runic-ogm` adds a Cypher mapping reference and
+  a statement catalog example.
+- `jenreh-reflex` 0.5.1: `appkit-mantine-reference` 1.11 targets Mantine 9.9.0 and
+  documents the new 9.8/9.9 components: `persona`, `stat` (+ `countdown`), `qr_code`,
+  `masked_date_input`, quarter and week pickers, `mentions`, `phone_input`, `color_wheel`,
+  `emoji_picker` (inline, input, popover), `diff`, `compare_slider`, `tilt` and
+  `download_trigger`, plus new props on `notification`, `scroll_area`, `slider`,
+  `number_input`, `overlay` and `schedule`.
 - `jenreh-reflex` 0.5.0: new `appkit-copilotkit` 1.0 skill (CopilotKit chat UI, Python
   AG-UI runtime, frontend tools, human-in-the-loop, shared state, testing).
   `appkit-user` 1.4 documents `protected_routes`, `session_filter_state`, `public_states`
@@ -35,14 +64,6 @@ All notable changes to this repo are documented here. Format loosely follows
   `bounds_max_zoom`, marker labels go inside `mn.marker.content`, and the
   `bars_list` data keys are `name` / `value`.
 - `jenreh-reflex` 0.4.2: `appkit-user` 1.3.
-- The repo is now a curated marketplace managed by
-  [skill-dojo](https://github.com/jenreh/skill-dojo) (pinned by git commit until its first
-  release). `registry/` tracks every plugin as a `local` item, `registry/lock.json` pins
-  per-file hashes, and each `SKILL.md` / `plugin.json` carries provenance metadata
-  (`jenreh.registry/` prefix, `com.jenreh.registry` extension). `scripts/` is gone:
-  `task validate`, `task build`, `task build:check` and `task lock:refresh` call
-  skill-dojo, and `.github/workflows/validate-marketplace.yml` replaces `validate.yml`.
-  `add-skills.sh` is replaced by `skill-dojo vendor`.
 - Local MCP servers are pinned to exact versions:
   `@mettamatt/code-reasoning@0.8.1`, `duckduckgo-mcp-server==0.7.0` (jenreh-core),
   `chrome-devtools-mcp@1.13.0`, `@playwright/mcp@0.0.86` (jenreh-reflex).

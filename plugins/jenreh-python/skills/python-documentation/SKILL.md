@@ -1,25 +1,13 @@
 ---
 name: "python-documentation"
 description: "Docs-as-code for Python projects: Markdown in docs/, rendered by pypress. Covers use cases, reduced arc42 architecture, ADRs, deployment and operations, release process, changelog and release notes, user guide and glossary, plus agentic AI pages (agents, tools, prompts, evals, safety, API) and data science pages (data cards, model cards, experiment records, model evaluation, monitoring). Use it whenever the user wants to set up, restructure, update or audit project documentation, document a change, diff or pull request, write an ADR or record a design decision, prepare a release or changelog, document an agent, tool, prompt, dataset, model or experiment, or find stale, duplicated or broken docs, even if they only say 'update the docs'. Not for docstrings or code comments alone, a standalone README, or writing unrelated to a project's documentation."
-metadata:
-  jenreh.registry/id: "jenreh:jenreh-python"
-  jenreh.registry/kind: "local"
-  jenreh.registry/version: "0.7.0"
-  jenreh.registry/source-marketplace: "jenreh/agent-skills"
-  jenreh.registry/source-commit: "eb24764cea7639b9015655a8da5b0f46f5840c75"
-  jenreh.registry/source-license: "MIT"
-  jenreh.registry/source-path: "plugins/jenreh-python/skills/python-documentation"
-  jenreh.registry/source-digest: "2a9e7c6f0e4bb1eb2e261c5d1ed752cd336f8ab69e048347e62654a6328dee84"
-  jenreh.registry/risk-tier: "standard"
-  jenreh.registry/data-classification: "internal"
-  jenreh.registry/supported-channels: "beta,stable"
 ---
 
 # Python Project Documentation
 
 One set of Markdown pages in `docs/`, for developers and end users, for Python 3.12 projects, rendered by pypress. This skill decides where each topic lives and how the pages stay current.
 
-Related skills, do not repeat them: `python-architecture` (slices and layers that the building blocks page describes), `mermaid-skill` (diagram syntax), `create-readme` (the repository README).
+Related skills, do not repeat them: `python-architecture` (slices and layers that the building blocks page describes), `svg-diagrams` (every diagram, as an SVG file in `docs/diagrams/`), `create-readme` (the repository README).
 
 ## Principles
 
@@ -35,7 +23,7 @@ Related skills, do not repeat them: `python-architecture` (slices and layers tha
 The base rules in this file always apply. Extensions add rules on top.
 
 | Profile | Applies to | Read |
-|---|---|---|
+| --- | --- | --- |
 | `software-agentic` | LLM agents, tools, RAG, workflows. Any project with a public API uses its `api/` rule only | `references/software-agentic.md` |
 | `data-science` | Data preparation, features, experiments, training, model deployment and monitoring | `references/data-science.md` |
 
@@ -60,7 +48,11 @@ docs/
   release/         process.md, changelog.md
 ```
 
-Use numeric prefixes where order matters. Add other arc42 chapters (constraints, quality requirements, `11-risks.md`) only when needed.
+Use numeric prefixes where order matters. Add other arc42 chapters (constraints, quality requirements, `11-risks.md`) only when needed. Group the directories into "menus" for pypress:
+
+- "User Guide": user/*
+- "Development": everything else
+- "Operations": operations/*, release/*
 
 ## Ownership
 
@@ -81,7 +73,7 @@ Before writing a fact, find its home. If it already lives elsewhere, link to it.
 Copy the template, then fill it. `<extension>` templates are listed in the extension references.
 
 | Page | Template in `templates/base/` |
-|---|---|
+| --- | --- |
 | Home, site config | `index.md`, `pypress.json` |
 | Use case, ADR | `use-case.md`, `adr.md` |
 | Architecture chapters | `goals.md`, `context.md`, `building-blocks.md`, `runtime.md`, `glossary.md` |
@@ -126,7 +118,7 @@ Pages without a template (installation, configuration, runbooks, tutorials, FAQ)
 3. Read the affected pages, plan the edits, then apply them. If nothing documented changed (refactoring, tests, formatting), say so and edit nothing.
 
 | Change in the repository | Update |
-|---|---|
+| --- | --- |
 | User-visible behaviour | `user/` page, use case, changelog |
 | Configuration option or environment variable | `operations/` configuration |
 | Deployment or infrastructure | `operations/`, and the infrastructure diagram if the topology changed |
@@ -169,7 +161,7 @@ Audit reads and reports. Change nothing unless the user asks.
 ## Reference files
 
 | Task | Read |
-|---|---|
+| --- | --- |
 | Create, move or link pages, edit navigation, add diagrams, preview the site | `references/pypress.md` |
 | Agents, tools, prompts, evals, safety, API | `references/software-agentic.md` |
 | Datasets, models, experiments, model evaluation, monitoring | `references/data-science.md` |

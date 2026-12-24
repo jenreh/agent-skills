@@ -36,7 +36,7 @@
       "name": "jenreh-graphdb",
       "source": "./plugins/jenreh-graphdb",
       "description": "Graph database skills: runic-ogm, runic-migrate.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": { "name": "Jens Rehpöhler" },
       "license": "MIT"
     },
@@ -44,15 +44,15 @@
       "name": "jenreh-python",
       "source": "./plugins/jenreh-python",
       "description": "Python skills: python-architecture, python-coding, python-clean-code, python-documentation, appkit-commons, code-cleanup, code-review-high, code-simplifier, docker-multi-stage, github-actions-cicd, systematic-debugging, test-driven-development.",
-      "version": "0.7.0",
+      "version": "0.7.2",
       "author": { "name": "Jens Rehpöhler" },
       "license": "MIT"
     },
     {
       "name": "jenreh-reflex",
       "source": "./plugins/jenreh-reflex",
-      "description": "reflex.dev / AppKit web skills: appkit-copilotkit, appkit-mantine-reference, appkit-user, reflex-docs, reflex-state-and-architecture, reflex-testing-state.",
-      "version": "0.5.0",
+      "description": "reflex.dev / AppKit web skills: appkit-a2ui, appkit-copilotkit, appkit-mantine-reference, appkit-user, reflex-docs, reflex-state-and-architecture, reflex-testing-state.",
+      "version": "0.6.0",
       "author": { "name": "Jens Rehpöhler" },
       "license": "MIT"
     },
@@ -75,8 +75,8 @@
     {
       "name": "jenreh-tools",
       "source": "./plugins/jenreh-tools",
-      "description": "Developer tool skills: commit-msg, create-readme, docs-diagrams, drawio-skill, mermaid-skill, release.",
-      "version": "0.2.0",
+      "description": "Developer tool skills: commit-msg, create-readme, drawio-skill, mermaid-skill, release, svg-diagrams.",
+      "version": "0.3.0",
       "author": { "name": "Jens Rehpöhler" },
       "license": "MIT"
     }

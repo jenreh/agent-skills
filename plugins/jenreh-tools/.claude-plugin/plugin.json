@@ -1,33 +1,19 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "jenreh-tools",
-  "description": "Developer tool skills: commit-msg, create-readme, docs-diagrams, drawio-skill, mermaid-skill, release.",
-  "version": "0.2.0",
+  "description": "Developer tool skills: commit-msg, create-readme, drawio-skill, mermaid-skill, release, svg-diagrams.",
+  "version": "0.3.0",
   "author": { "name": "Jens Rehpöhler" },
   "homepage": "https://github.com/jenreh/agent-skills",
   "repository": "https://github.com/jenreh/agent-skills",
   "license": "MIT",
   "keywords": ["agent-skills", "claude-code", "git", "release", "documentation", "diagrams"],
   "extensions": {
-    "com.jenreh.registry": {
-      "registryId": "jenreh:jenreh-tools",
-      "kind": "local",
-      "upstreamMarketplace": "jenreh/agent-skills",
-      "upstreamCommit": "da6be7a816a54981a67640043310219e3297329b",
-      "upstreamLicense": "MIT",
-      "sourceDigest": "9f6980a551bf9c27ea7a7b4b20faa39cb2f9aaafd6e5a877faea4f41e2c25d93",
-      "riskTier": "standard",
-      "dataClassification": "internal",
-      "supportedChannels": [
-        "beta",
-        "stable"
-      ]
-    },
     "com.openai": {
       "interface": {
         "displayName": "jenreh Tools",
         "shortDescription": "Commit messages, releases, READMEs, and diagrams",
-        "longDescription": "Developer tool skills: commit-msg, create-readme, docs-diagrams, drawio-skill, mermaid-skill, release.",
+        "longDescription": "Developer tool skills: commit-msg, create-readme, drawio-skill, mermaid-skill, release, svg-diagrams.",
         "developerName": "Jens Rehpöhler",
         "category": "Productivity",
         "websiteURL": "https://github.com/jenreh/agent-skills",

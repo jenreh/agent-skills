@@ -11,6 +11,8 @@ Python. It runs pydantic-ai agents through `pydantic_ai.ui.ag_ui.AGUIAdapter`.
 - Instructions and agent context
 - Auth and thread ownership
 - Wire contract
+- Options per run: `prepare_run`
+- Errors, limits and stopped runs
 - Thread history: `conversation_store`
 - Limits
 
@@ -38,8 +40,8 @@ app = rx.App(api_transformer=[api_app, add_session_guard, add_https_middleware])
 - Register agents **before** building the router is not required (lookup is per
   request), but do it at import time so `/info` lists them.
 - `create_copilotkit_router(registry=None, prefix=None, tracker=None, keep_alive_s=None,
-  conversation_store=None)`: unset arguments come from `CopilotKitConfig` and
-  `agent_registry()`.
+  conversation_store=None, activity=None, required_role=None)`: unset arguments come
+  from `CopilotKitConfig` and `agent_registry()`.
 - Do not add `CORSMiddleware`; Reflex handles CORS for the dev ports.
 - The config section must be on the app config so it gets registered:
   `copilotkit: CopilotKitConfig | None = None` in the app's `ApplicationConfig`.
@@ -142,12 +144,54 @@ run ends with the tool call, and the browser starts the next run with the result
 |---|---|
 | `GET {prefix}/info` | `{version, agents: {id: {name, description, className}}, mode: "sse", ...}`; Intelligence features off |
 | `POST {prefix}/agent/{id}/run` | AG-UI `RunAgentInput` (camelCase) → `text/event-stream` of AG-UI events; 404 `{"error": "Agent not found"}` for unknown ids |
-| `POST {prefix}/agent/{id}/connect` | body `{threadId}`: replays the active run's frames so far, then follows it live; else, with a `conversation_store`, the stored thread as one `MESSAGES_SNAPSHOT`; otherwise an empty stream |
+| `POST {prefix}/agent/{id}/connect` | body `{threadId}`: with a `conversation_store`, the stored messages as one `MESSAGES_SNAPSHOT`; an active run is replayed from its start and followed live, after the messages before its answer; without both an empty stream |
 | `POST {prefix}/agent/{id}/stop/{thread_id}` | cancels the active run → `{"stopped": true}` |
 
 Each `/run` drives the agent in a background task (`ActiveRun`) that fans SSE frames
 out to subscribers; a client disconnect does not stop the run, `/stop` does, and a new
 run on the same thread cancels the old one. Idle streams get `": keep-alive\n\n"`.
+
+## Options per run: `prepare_run`
+
+`prepare_run(user, run_input) -> RunOptions` decides everything that may differ from
+run to run of one shared agent: `deps`, `model`, `model_settings`, `toolsets`,
+`capabilities`, `instructions`, `notices`, `max_requests` and `on_finish`.
+
+```python
+from appkit_copilotkit.backend.runtime import RunOptions, RunOutcome, RunRejectedError
+
+
+async def prepare(user: User, run_input: RunAgentInput) -> RunOptions:
+    props = run_input.forwarded_props or {}  # untrusted: comes from the browser
+    if props.get("model") not in allowed_models(user):
+        raise RunRejectedError("model_denied", "This model is not available.")
+
+    async def finish(outcome: RunOutcome) -> None:
+        await track(user.user_id, outcome.status, outcome.usage)
+
+    return RunOptions(model=props["model"], on_finish=finish)
+
+
+AgentRegistration(agent_id="chat", agent=agent, prepare_run=prepare)
+```
+
+- Set either `prepare_run` or `deps_factory`; both raise `ValueError`.
+- `RunRejectedError(code, message)` ends the run with that code and message.
+- `mcp_app_handler` and `surface_action_handler` answer MCP App pages and clicks on
+  surfaces that a server drew, without asking the model.
+- `activity=ThreadActivity()` on the router tells a page which threads of a user are
+  running, done or failed (`activity.statuses(user_id)`).
+- `required_role="..."` on the router closes all its routes to users without the role.
+
+## Errors, limits and stopped runs
+
+- The browser gets a code (`run_failed`, `model_rate_limited`, `model_overloaded`) and
+  a general text for this code; the real error is in the server log. `expose_errors=True` on the
+  registration sends the real text. Use it for demos only.
+- `RunOptions.max_requests` (default 50) limits the model requests of one turn, not of
+  the whole thread.
+- With a store, a stopped run keeps its partial answer and a failed run keeps the
+  question.
 
 ## Thread history: `conversation_store`
 
@@ -179,8 +223,8 @@ app:
   restart or dev reload, which can also drop a pending approval's tool result.
 - `database` (`SqlConversationStore`) keeps threads in the app database through
   `get_asyncdb_session()`. It needs the tables `copilotkit_conversations` and
-  `copilotkit_conversation_entries` (Alembic migration
-  `2026_12_09_add_copilotkit_conversations.py`; write your own app's by hand, no
+  `copilotkit_conversation_entries` (template: the appkit repository,
+  `alembic/versions/2026_12_09_add_copilotkit_conversations.py`; write your own app's by hand, no
   autogenerate) and the database `encryption_key`: message contents, titles,
   metadata and pending tool calls are encrypted at rest. Pass
   `SqlConversationStore(session_factory)` to use another async session (tests use
@@ -195,7 +239,31 @@ app:
 
 - Run tracking is in memory and single process: `/connect` and `/stop` only reach
   runs of the same worker. Multi-worker deployments need sticky sessions.
-- Replay buffer: 5000 frames per run; beyond that `/connect` returns an empty stream.
+- Replay buffer: 50,000 frames per run; beyond that `/connect` sends only the stored
+  messages (without a store an empty stream).
 - Thread history needs a `conversation_store`; there are no `threadEndpoints`
   (no thread list or delete API).
-- No Copilot Cloud / Intelligence, transcription, A2UI or v1 API.
+- No Copilot Cloud / Intelligence, transcription, A2UI function calls (`callMcpTool`) or v1 API.
+- A2UI (v1.0) is supported: see the A2UI section below.
+
+## A2UI surfaces
+
+Configured agents: set `a2ui: true`. Agents in code need both the tools and the flag:
+
+```python
+from appkit_copilotkit.a2ui_tools import a2ui_toolset
+
+agent = Agent(model, toolsets=[a2ui_toolset()])  # or a2ui_toolset([catalog_id])
+registry.register(AgentRegistration(agent_id="surfaces", agent=agent, a2ui=True))
+```
+
+Mount the provider with `ck(..., a2ui=True)`. The agent gets `render_a2ui`,
+`update_a2ui_data` and `delete_a2ui_surface` (`appkit_copilotkit.a2ui_tools`).
+The model writes the surface in A2UI Express, `root = ...` first; the runtime
+streams the growing surface as `a2ui-surface` activity snapshots while the tool
+arguments arrive, and rebuilds surfaces from the stored history on reload.
+Clicks come back as `forwardedProps.a2uiAction` and become a hidden user
+message. Catalogs: the standard basic catalog and the appkit Mantine catalog
+(charts, tables, MapLibre map) from `appkit-a2ui`. `render_ui` is unchanged.
+Limits: `a2ui_catalogs` of the agent config restricts catalogs; the model is
+not restricted to the catalogs the browser reports.

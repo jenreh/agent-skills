@@ -6,18 +6,6 @@ description: >
   API routes, authentication, deploying apps, or wrapping React components.
   Load when the user is working with Reflex (rx), writing .py files that import reflex,
   or asking about Reflex concepts like State, Vars, EventHandlers, or Components.
-metadata:
-  jenreh.registry/id: "jenreh:jenreh-reflex"
-  jenreh.registry/kind: "local"
-  jenreh.registry/version: "0.5.0"
-  jenreh.registry/source-marketplace: "jenreh/agent-skills"
-  jenreh.registry/source-commit: "6107bdc82a61cd4d88a432748cdc9e31914665c1"
-  jenreh.registry/source-license: "MIT"
-  jenreh.registry/source-path: "plugins/jenreh-reflex/skills/reflex-docs"
-  jenreh.registry/source-digest: "9f7834033deb1d34cffdb1c17b58797fb3f986363c04024cf9e8591f9fa5e75e"
-  jenreh.registry/risk-tier: "standard"
-  jenreh.registry/data-classification: "internal"
-  jenreh.registry/supported-channels: "beta,stable"
 ---
 
 # Reflex Documentation

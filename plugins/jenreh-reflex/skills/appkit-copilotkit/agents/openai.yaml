@@ -1,6 +1,6 @@
 interface:
   display_name: "AppKit CopilotKit"
-  short_description: "Copilot chats, tools, and shared state in appkit apps"
+  short_description: "Agent chats with tools, approvals, and cards in Reflex apps"
   icon_small: "./assets/jenreh.svg"
   icon_large: "./assets/jenreh.svg"
   brand_color: "#4476AF"
