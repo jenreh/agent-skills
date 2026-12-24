@@ -4,18 +4,6 @@ description: Refactor and simplify Python files modified in the current session 
 disable-model-invocation: true
 allowed-tools: Read, Edit, Agent, Bash(git diff *), Bash(git ls-files *), Bash(task format *), Bash(task lint *), Bash(task typecheck *), mcp__code-reasoning__code-reasoning, mcp__plugin_jenreh-core_code-reasoning__code-reasoning, mcp__plugin_jenreh-python_context7__query-docs, mcp__plugin_jenreh-python_context7__resolve-library-id
 argument-hint: "[files...]"
-metadata:
-  jenreh.registry/id: "jenreh:jenreh-python"
-  jenreh.registry/kind: "local"
-  jenreh.registry/version: "0.7.0"
-  jenreh.registry/source-marketplace: "jenreh/agent-skills"
-  jenreh.registry/source-commit: "eb24764cea7639b9015655a8da5b0f46f5840c75"
-  jenreh.registry/source-license: "MIT"
-  jenreh.registry/source-path: "plugins/jenreh-python/skills/code-cleanup"
-  jenreh.registry/source-digest: "2a9e7c6f0e4bb1eb2e261c5d1ed752cd336f8ab69e048347e62654a6328dee84"
-  jenreh.registry/risk-tier: "standard"
-  jenreh.registry/data-classification: "internal"
-  jenreh.registry/supported-channels: "beta,stable"
 ---
 
 # Code Cleanup

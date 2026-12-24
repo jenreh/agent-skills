@@ -18,17 +18,6 @@ metadata:
   original-author: Confident AI
   category: observability
   tags: "opentelemetry, otlp, azure-monitor, application-insights, azure-ai-foundry, aws, xray"
-  jenreh.registry/id: "jenreh:jenreh-agents"
-  jenreh.registry/kind: "local"
-  jenreh.registry/version: "0.1.1"
-  jenreh.registry/source-marketplace: "jenreh/agent-skills"
-  jenreh.registry/source-commit: "eb24764cea7639b9015655a8da5b0f46f5840c75"
-  jenreh.registry/source-license: "Apache-2.0"
-  jenreh.registry/source-path: "plugins/jenreh-agents/skills/deepeval-otel"
-  jenreh.registry/source-digest: "7bf1adbcd92f39f3485c8d8d356876972a4fb128ecd47c02f2d09dc4f4070aef"
-  jenreh.registry/risk-tier: "standard"
-  jenreh.registry/data-classification: "internal"
-  jenreh.registry/supported-channels: "beta,stable"
 ---
 
 # OpenTelemetry export to Azure or AWS

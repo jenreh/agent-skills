@@ -2,18 +2,6 @@
 name: brainstorming
 description: "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation)."
 argument-hint: "[idea]"
-metadata:
-  jenreh.registry/id: "jenreh:jenreh-core"
-  jenreh.registry/kind: "local"
-  jenreh.registry/version: "0.6.0"
-  jenreh.registry/source-marketplace: "jenreh/agent-skills"
-  jenreh.registry/source-commit: "eb24764cea7639b9015655a8da5b0f46f5840c75"
-  jenreh.registry/source-license: "MIT"
-  jenreh.registry/source-path: "plugins/jenreh-core/skills/brainstorming"
-  jenreh.registry/source-digest: "572f086fb2b9aecf7b94a29a0fa344a798b5e7e16b6619a33bf93c9556edca2f"
-  jenreh.registry/risk-tier: "standard"
-  jenreh.registry/data-classification: "internal"
-  jenreh.registry/supported-channels: "beta,stable"
 ---
 
 # Brainstorming

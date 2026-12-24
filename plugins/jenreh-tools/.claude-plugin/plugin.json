@@ -9,20 +9,6 @@
   "license": "MIT",
   "keywords": ["agent-skills", "claude-code", "git", "release", "documentation", "diagrams"],
   "extensions": {
-    "com.jenreh.registry": {
-      "registryId": "jenreh:jenreh-tools",
-      "kind": "local",
-      "upstreamMarketplace": "jenreh/agent-skills",
-      "upstreamCommit": "da6be7a816a54981a67640043310219e3297329b",
-      "upstreamLicense": "MIT",
-      "sourceDigest": "9f6980a551bf9c27ea7a7b4b20faa39cb2f9aaafd6e5a877faea4f41e2c25d93",
-      "riskTier": "standard",
-      "dataClassification": "internal",
-      "supportedChannels": [
-        "beta",
-        "stable"
-      ]
-    },
     "com.openai": {
       "interface": {
         "displayName": "jenreh Tools",

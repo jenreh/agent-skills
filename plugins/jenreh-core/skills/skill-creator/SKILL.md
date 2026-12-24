@@ -1,18 +1,6 @@
 ---
 name: skill-creator
 description: Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.
-metadata:
-  jenreh.registry/id: "jenreh:jenreh-core"
-  jenreh.registry/kind: "local"
-  jenreh.registry/version: "0.6.0"
-  jenreh.registry/source-marketplace: "jenreh/agent-skills"
-  jenreh.registry/source-commit: "eb24764cea7639b9015655a8da5b0f46f5840c75"
-  jenreh.registry/source-license: "MIT"
-  jenreh.registry/source-path: "plugins/jenreh-core/skills/skill-creator"
-  jenreh.registry/source-digest: "572f086fb2b9aecf7b94a29a0fa344a798b5e7e16b6619a33bf93c9556edca2f"
-  jenreh.registry/risk-tier: "standard"
-  jenreh.registry/data-classification: "internal"
-  jenreh.registry/supported-channels: "beta,stable"
 ---
 
 # Skill Creator

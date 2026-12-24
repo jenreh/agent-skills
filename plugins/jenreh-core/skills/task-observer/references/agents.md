@@ -150,8 +150,8 @@ mechanics differ.
 ## Install layout
 
 The skill folder is the same bytes for every agent. Install it once and expose it
-to the others by symlink, as `docs/cross-agent-skills.md` in this repository does
-(`.agents/skills` for Codex and Copilot, `.claude/skills` for Claude Code).
+to the others by symlink (`.agents/skills` for Codex and Copilot, `.claude/skills` for
+Claude Code), or install it as a plugin in each agent.
 
 A symlinked skills entry changes the staging check: resolve the live path before
 copying and prove the staged copy is a distinct file, not an equal one

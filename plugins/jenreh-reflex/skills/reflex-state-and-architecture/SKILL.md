@@ -5,19 +5,8 @@ description: >
   service registry, repository pattern, database models, project architecture.
 metadata:
   author: jens-rehpoehler
-  version: "1.2"
+  version: "1.3"
   license: MIT
-  jenreh.registry/id: "jenreh:jenreh-reflex"
-  jenreh.registry/kind: "local"
-  jenreh.registry/version: "0.5.0"
-  jenreh.registry/source-marketplace: "jenreh/agent-skills"
-  jenreh.registry/source-commit: "6107bdc82a61cd4d88a432748cdc9e31914665c1"
-  jenreh.registry/source-license: "MIT"
-  jenreh.registry/source-path: "plugins/jenreh-reflex/skills/reflex-state-and-architecture"
-  jenreh.registry/source-digest: "9f7834033deb1d34cffdb1c17b58797fb3f986363c04024cf9e8591f9fa5e75e"
-  jenreh.registry/risk-tier: "standard"
-  jenreh.registry/data-classification: "internal"
-  jenreh.registry/supported-channels: "beta,stable"
 ---
 
 # Reflex Best Practices
@@ -61,7 +50,7 @@ app/
 
 | Anti-pattern | Correct approach |
 |---|---|
-| Storing SQLAlchemy entity objects in state | Use `rx.Base` display models |
+| Storing SQLAlchemy entity objects in state | Use Pydantic `BaseModel` display models |
 | Calling `service_registry()` at module level | Call inside functions/methods |
 | Mutating state without `yield` in async gen | Always `yield` after mutations |
 | Fat page functions | Decompose into `_section()` helpers |
@@ -70,6 +59,11 @@ app/
 | `and` / `or` inside `rx.cond(...)` | Use `&` and `\|` operators |
 | Calling a background task directly from a handler | `yield MyState.background_task` — always yield the method reference |
 | Duplicating CRUD in repositories | Use `BaseRepository` methods directly; only add custom query methods |
+| Using a backend var (`State._x`) as a prop or child | It exists only on the server; pass `State._x.default_value()` for its default |
+| Assigning a var on the class (`State.x = value`), raises `TypeError` | `State.__fields__["x"].set_default(value)`, or declare config as `ClassVar` |
+| Writing state in a background task outside `async with self`, inherited vars included | Wrap writes in `async with self`; otherwise `ImmutableStateError` |
+| Several backend versions behind one load balancer (rolling deploy) | Sticky sessions; on a state-tree hash mismatch a production page reloads once, then shows a banner |
+| Non fork-safe app (threads or database connections opened at import) with Granian on Linux, which forks the workers | `REFLEX_BACKEND_START_METHOD=spawn` |
 
 ---
 
@@ -333,7 +327,7 @@ config class, service, repository, or entity.** The rules:
   background processors and callbacks outside the request lifecycle).
 - Entities inherit `Entity, Base` (from `appkit_commons.database.entities`; `id`,
   `created`, `updated` included) and expose `to_dict()`.
-- State holds `rx.Base` display models built with `MyModel(**e.to_dict())`, never
+- State holds Pydantic `BaseModel` display models built with `MyModel(**e.to_dict())`, never
   SQLAlchemy entities (lazy-loaded relationships fail outside the session).
 
 ---

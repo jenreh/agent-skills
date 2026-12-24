@@ -3,17 +3,6 @@ name: code-simplifier
 description: Simplify and refine recently changed code for clarity, consistency, and maintainability while preserving its exact behavior. Use when the user asks to simplify code, reduce nesting, remove redundant abstractions, improve naming, or apply the code-simplifier workflow. Follow the target project's language and conventions.
 metadata:
   short-description: Simplify recently changed code for readability and maintainability while preserving behavior.
-  jenreh.registry/id: "jenreh:jenreh-python"
-  jenreh.registry/kind: "local"
-  jenreh.registry/version: "0.7.0"
-  jenreh.registry/source-marketplace: "jenreh/agent-skills"
-  jenreh.registry/source-commit: "eb24764cea7639b9015655a8da5b0f46f5840c75"
-  jenreh.registry/source-license: "MIT"
-  jenreh.registry/source-path: "plugins/jenreh-python/skills/code-simplifier"
-  jenreh.registry/source-digest: "2a9e7c6f0e4bb1eb2e261c5d1ed752cd336f8ab69e048347e62654a6328dee84"
-  jenreh.registry/risk-tier: "standard"
-  jenreh.registry/data-classification: "internal"
-  jenreh.registry/supported-channels: "beta,stable"
 ---
 
 # Code simplifier

@@ -4,18 +4,6 @@ description: Generate Mermaid diagrams (.mmd) and export to PNG/SVG/PDF using mm
 homepage: https://github.com/Agents365-ai/365-skills
 version: 1.3.0
 allowed-tools: Bash(python3 ${CLAUDE_SKILL_DIR}/scripts/*) Bash(mmdc *)
-metadata:
-  jenreh.registry/id: "jenreh:jenreh-tools"
-  jenreh.registry/kind: "local"
-  jenreh.registry/version: "0.2.0"
-  jenreh.registry/source-marketplace: "jenreh/agent-skills"
-  jenreh.registry/source-commit: "da6be7a816a54981a67640043310219e3297329b"
-  jenreh.registry/source-license: "MIT"
-  jenreh.registry/source-path: "plugins/jenreh-tools/skills/mermaid-skill"
-  jenreh.registry/source-digest: "9f6980a551bf9c27ea7a7b4b20faa39cb2f9aaafd6e5a877faea4f41e2c25d93"
-  jenreh.registry/risk-tier: "standard"
-  jenreh.registry/data-classification: "internal"
-  jenreh.registry/supported-channels: "beta,stable"
 ---
 
 # Mermaid Diagrams

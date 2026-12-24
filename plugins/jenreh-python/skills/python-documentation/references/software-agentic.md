@@ -26,7 +26,7 @@ Topics whose home is already a base folder:
 | Topic | Home |
 |---|---|
 | Model and provider choice, build vs. buy, RAG vs. fine-tuning, framework and orchestration choice | ADR in `architecture/09-decisions/` |
-| Agent runtime flows | Mermaid sequence diagrams in `architecture/06-runtime.md`, linked from the agent page |
+| Agent runtime flows | Flow diagrams (`docs-diagrams` skill) in `architecture/06-runtime.md`, linked from the agent page |
 | Cost, latency and observability setup | `operations/`, linked from the agent page |
 
 ## Templates
